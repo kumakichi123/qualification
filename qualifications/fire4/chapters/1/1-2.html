@@ -1,0 +1,370 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4類消防設備士 教科書 | 1-2 火災予防</title>
+<style>
+    /* --- 基本設定 --- */
+    :root {
+        --main-color: #2c3e50;    /* 濃い紺色 */
+        --accent-red: #e74c3c;    /* 重要・暗記用（赤） */
+        --accent-bg-red: #fadbd8; 
+        --accent-blue: #2980b9;   /* 解説用（青） */
+        --accent-bg-blue: #d6eaf8;
+        --bg-color: #fdfbf7;      /* 生成り色 */
+        --panel-bg: #ffffff;      
+        --border-color: #ddd;
+    }
+
+    body {
+        font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--main-color);
+        line-height: 1.8;
+        margin: 0;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: var(--panel-bg);
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+        background-color: var(--main-color);
+        color: #fff;
+        padding: 15px 20px;
+        border-radius: 4px;
+        font-size: 24px;
+        margin-bottom: 30px;
+        text-align: center;
+        letter-spacing: 0.05em;
+    }
+
+    h2 {
+        border-bottom: 3px solid var(--main-color);
+        padding-bottom: 5px;
+        margin-top: 50px;
+        font-size: 20px;
+    }
+
+    h3 {
+        border-left: 6px solid var(--accent-red);
+        padding-left: 10px;
+        margin-top: 40px;
+        font-size: 18px;
+        background: linear-gradient(to right, #fef9f9, #fff);
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+
+    p { margin-bottom: 1.5em; }
+    
+    .red-text { color: var(--accent-red); font-weight: bold; }
+    b { color: #000; background: linear-gradient(transparent 70%, #ffeb3b 70%); }
+    .note { font-size: 0.9em; color: #666; margin-left: 1em; }
+
+    /* --- ボックス --- */
+    .intro-box {
+        background-color: #eaf2f8;
+        border: 2px solid #aed6f1;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+    .point-box {
+        background-color: #fef5e7;
+        border: 2px solid #f5b041;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .box-title {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+        color: #d35400;
+    }
+
+    /* --- テーブル --- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95rem;
+    }
+    th, td {
+        border: 1px solid var(--border-color);
+        padding: 12px 15px;
+        vertical-align: top;
+    }
+    .compare-table th {
+        background-color: #f2f2f2;
+        width: 25%;
+        text-align: center;
+    }
+
+    /* --- 問題・解説 --- */
+    .quiz-section {
+        margin-top: 50px;
+        padding: 20px;
+        background-color: #fff;
+        border: 2px dashed var(--main-color);
+        border-radius: 10px;
+    }
+    details {
+        margin-top: 15px;
+        background-color: #f8f9fa;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    details:hover { background-color: #e9ecef; }
+    summary { font-weight: bold; color: var(--main-color); outline: none; }
+    .answer-box {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ccc;
+        color: #333;
+    }
+
+    /* --- スマホ対応 --- */
+    @media (max-width: 600px) {
+        .container { padding: 15px; }
+        h1 { font-size: 20px; }
+        th, td { display: block; width: 100%; box-sizing: border-box; }
+        th { text-align: left; background-color: #f2f2f2; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>1-2 火災予防</h1>
+
+    <div class="intro-box">
+        <span class="box-title">💡 消防署の人は、いつでも勝手に入っていいの？</span>
+        <p>
+            1-1では建物の種類を覚えました。次は、その建物がルールを守っているかチェックする<b>「消防機関（消防署の人たち）」</b>について学びます。
+        </p>
+        <p>
+            みなさんは「消防署の人なら、火事の予防のために、どんな建物でも勝手に入って検査できる」と思っていませんか？<br>
+            実は、<span class="red-text">「個人の家」</span>や<span class="red-text">「権限のない人」</span>に関しては、法律で厳しいルール（制限）が決まっています。
+        </p>
+        <p>
+            この単元では、<b>「誰が命令できるのか（偉い人は誰か）」</b>と<b>「立入検査のルール」</b>を整理します。試験では「やっていいこと・ダメなこと」のマルバツがよく問われます。
+        </p>
+    </div>
+
+    <h3>1. 消防機関の登場人物と権限</h3>
+    <p>
+        法律上、権限を持っている人が誰なのかを区別することがスタートです。<br>
+        また、命令などの対象となる<b>「関係者」</b>とは、1-1で学んだ通り<b>「所有者・管理者・占有者」</b>の3者を指します。
+    </p>
+
+    <table class="compare-table">
+        <tr>
+            <th>役職</th>
+            <th>役割と権限</th>
+        </tr>
+        <tr>
+            <td>
+                <b>消防長・消防署長</b><br>
+                <small>（トップ・責任者）</small>
+            </td>
+            <td>
+                <ul>
+                    <li>建物の関係者に対して、改修や使用停止などの<span class="red-text">「命令」</span>を出せる権限を持っています。</li>
+                    <li>部下に「立入検査」を命じることができます。</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>消防吏員・消防職員</b><br>
+                <small>（プロの消防士）</small>
+            </td>
+            <td>
+                <ul>
+                    <li>現場に行って<span class="red-text">「立入検査」</span>をする役割です。</li>
+                    <li>現場で「焚き火をやめなさい」などの警告（行為の制止）はできますが、建物の改修命令などの強い権限はありません。</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>消防団員</b><br>
+                <small>（非常勤・ボランティア）</small>
+            </td>
+            <td>
+                <ul>
+                    <li>プロの消防士（吏員）に比べて、権限が制限されています。</li>
+                    <li>原則として、立入検査や命令を勝手に行うことはできません。<br>
+                    <span class="note">※検査を行う場合は、日時や場所の指定を受ける必要があります。</span></li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">ここが試験に出る！</span>
+        <ul>
+            <li>建物を直させたり、使用禁止にする<b>「命令」</b>が出せるのは、<span class="red-text">「消防長または消防署長」</span>だけです。現場の職員が勝手に出すことはできません。</li>
+        </ul>
+    </div>
+
+    <h3>2. 立入検査のルール</h3>
+    <p>
+        消防職員が建物に入って検査することを「立入検査」といいます。<br>
+        ここには<b>試験に絶対出る「3つのルール」</b>があります。
+    </p>
+
+    <table class="compare-table">
+        <tr>
+            <th>ルール</th>
+            <th>内容とポイント</th>
+        </tr>
+        <tr>
+            <td>
+                <b>(1) 個人の住居</b><br>
+                <small>（プライバシー保護）</small>
+            </td>
+            <td>
+                原則として、個人の家には立ち入ることはできません。<br>
+                例外として、以下の<b>どちらか</b>の条件が必要です。
+                <ul>
+                    <li>関係者の<span class="red-text">承諾</span>を得た場合</li>
+                    <li>火災発生の危険が著しく高いなど、<span class="red-text">特に緊急の必要がある</span>場合</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>(2) 時間の制限</b>
+            </td>
+            <td>
+                原則として、<b>時間帯の制限はありません</b>（夜間でも検査できます）。<br>
+                <span class="red-text">※「日没から日の出まではダメ」というひっかけ問題に注意！</span><br>
+                （夜営業のお店などもあるため、いつでもOKです）
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>(3) 証票の携帯</b>
+            </td>
+            <td>
+                検査をする職員は、身分を証明する<span class="red-text">「証票（しょうひょう）」</span>を持ち、関係者から求められたら見せなければなりません。
+            </td>
+        </tr>
+    </table>
+
+    <h3>3. 措置命令の種類</h3>
+    <p>
+        「火事になりそうで危ない！」という時、消防機関が出せる命令には2つのレベルがあります。
+    </p>
+
+    <h4>(1) 現場での応急的な命令（誰でもOK）</h4>
+    <p>
+        <b>対象</b>：火遊び、喫煙、焚き火、危険な物品の放置など。<br>
+        <b>権限者</b>：消防長、消防署長、<b>消防吏員（プロの職員）</b><br>
+        <span class="note">※「今すぐ火を消せ！」といった現場対応なので、一般の消防職員も命令できます。</span>
+    </p>
+
+    <h4>(2) 建物自体に関わる重い命令（トップのみ）</h4>
+    <p>
+        <b>対象</b>：消火器が置いていない、階段が崩れそう、避難口が塞がれているなど。<br>
+        <b>権限者</b>：<span class="red-text">消防長 または 消防署長</span> のみ。<br>
+        <b>命令内容</b>：
+    </p>
+    <ul>
+        <li><b>改修・移転・除去命令</b>：「設備を直しなさい」「邪魔な物をどかしなさい」</li>
+        <li><b>使用禁止・停止・制限命令</b>：「危ないから、直るまでこの建物を使うな」</li>
+    </ul>
+
+    <h3>4. 建築許可の「消防同意」</h3>
+    <p>
+        建物を作る時、役所（建築主事など）に「建築確認」を出しますが、消防のチェックも必要です。
+    </p>
+    <ul>
+        <li><b>消防同意</b>：建築許可を出す前に、建築主事等が消防長（署長）に「この計画で消防法的に問題ないか？」と同意を求める制度。</li>
+        <li><b>回答期限</b>：同意を求められた日から<span class="red-text">3日以内</span>（大きな建物は7日以内）。</li>
+    </ul>
+
+    <div class="quiz-section">
+        <h3>【1-2】 理解度チェックテスト</h3>
+        <p>ここまでの内容が定着しているか、実際の問題形式で確認しましょう。</p>
+        <hr>
+
+        <p><b>問1</b>　消防法に規定する立入検査に関する記述として、正しいものはどれか。</p>
+        <ol>
+            <li>関係者の承諾を得た場合または特に緊急の必要がある場合を除き、個人の住居に立ち入ることはできない。</li>
+            <li>立入検査を行う消防職員は、警察官の立会いがあれば証票を携帯しなくてもよい。</li>
+            <li>消防職員は、火災予防のため必要があるときは、日没から日の出までの間（夜間）は立入検査を行うことができない。</li>
+            <li>消防団員は、いつでも自由に担当区域の建物へ立入検査を行うことができる。</li>
+        </ol>
+        
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：1</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li><b>1が正しい記述です。</b>個人の家はプライバシー保護のため、原則立ち入り禁止です（承諾か緊急時のみ）。</li>
+                    <li>2は誤りです。必ず市町村長の定める証票を携帯しなければなりません。</li>
+                    <li>3は誤りです。時間の制限はないため、<b>夜間でも検査可能</b>です。</li>
+                    <li>4は誤りです。消防団員が検査をするには、事前に消防対象物や期日の指定を受ける必要があります。</li>
+                </ul>
+            </div>
+        </details>
+
+        <hr style="border-top:1px dashed #ddd; margin: 20px 0;">
+
+        <p><b>問2</b>　屋外において、火災予防上危険な行為をしている者に対して、必要な措置をとるべきことを<b>命じることができない</b>者は、次のうちどれか。</p>
+        <ol>
+            <li>消防長</li>
+            <li>消防署長</li>
+            <li>消防吏員</li>
+            <li>消防団長（消防本部のない市町村）</li>
+        </ol>
+
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：4</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>消防長、消防署長、消防吏員（プロの消防職員）は、危険な行為（焚き火など）に対して命令や制止を行うことができます。</li>
+                    <li><b>4の消防団長（および消防団員）には、法的な「措置命令」を出す権限はありません。</b></li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+</div>
+<script>
+(() => {
+  const send = () => {
+    const height = document.documentElement.scrollHeight;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "resize", id: "1-2", height }, "*");
+    }
+  };
+  window.addEventListener("load", () => {
+    send();
+    setTimeout(send, 200);
+    setTimeout(send, 600);
+  });
+  window.addEventListener("resize", send);
+})();
+</script>
+
+</body>
+</html>

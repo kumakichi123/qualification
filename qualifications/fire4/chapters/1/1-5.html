@@ -1,0 +1,384 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4類消防設備士 教科書 | 1-5 消防用設備等の設置・点検</title>
+<style>
+    /* --- 基本設定 --- */
+    :root {
+        --main-color: #2c3e50;    /* 濃い紺色 */
+        --accent-red: #e74c3c;    /* 重要・暗記用（赤） */
+        --accent-bg-red: #fadbd8; 
+        --accent-blue: #2980b9;   /* 解説用（青） */
+        --accent-bg-blue: #d6eaf8;
+        --bg-color: #fdfbf7;      /* 生成り色 */
+        --panel-bg: #ffffff;      
+        --border-color: #ddd;
+    }
+
+    body {
+        font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--main-color);
+        line-height: 1.8;
+        margin: 0;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: var(--panel-bg);
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+        background-color: var(--main-color);
+        color: #fff;
+        padding: 15px 20px;
+        border-radius: 4px;
+        font-size: 24px;
+        margin-bottom: 30px;
+        text-align: center;
+        letter-spacing: 0.05em;
+    }
+
+    h2 {
+        border-bottom: 3px solid var(--main-color);
+        padding-bottom: 5px;
+        margin-top: 50px;
+        font-size: 20px;
+    }
+
+    h3 {
+        border-left: 6px solid var(--accent-red);
+        padding-left: 10px;
+        margin-top: 40px;
+        font-size: 18px;
+        background: linear-gradient(to right, #fef9f9, #fff);
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+    
+    h4 {
+        margin-top: 25px;
+        font-size: 16px;
+        color: var(--main-color);
+        border-bottom: 1px dashed #ccc;
+        padding-bottom: 3px;
+        display: inline-block;
+        font-weight: bold;
+    }
+
+    p { margin-bottom: 1.5em; }
+    .red-text { color: var(--accent-red); font-weight: bold; }
+    b { color: #000; background: linear-gradient(transparent 70%, #ffeb3b 70%); }
+    .note { font-size: 0.9em; color: #666; margin-left: 1em; }
+
+    /* --- ボックス類 --- */
+    .intro-box {
+        background-color: #eaf2f8;
+        border: 2px solid #aed6f1;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+    .point-box {
+        background-color: #fef5e7;
+        border: 2px solid #f5b041;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .box-title {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+        color: #d35400;
+    }
+
+    /* --- テーブル --- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95rem;
+    }
+    th, td {
+        border: 1px solid var(--border-color);
+        padding: 12px 15px;
+        vertical-align: top;
+    }
+    .compare-table th {
+        background-color: #f2f2f2;
+        width: 25%;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    /* --- 問題・解説 --- */
+    .quiz-section {
+        margin-top: 50px;
+        padding: 20px;
+        background-color: #fff;
+        border: 2px dashed var(--main-color);
+        border-radius: 10px;
+    }
+    details {
+        margin-top: 15px;
+        background-color: #f8f9fa;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    details:hover { background-color: #e9ecef; }
+    summary { font-weight: bold; color: var(--main-color); outline: none; }
+    .answer-box {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ccc;
+        color: #333;
+    }
+
+    /* --- スマホ対応 --- */
+    @media (max-width: 600px) {
+        .container { padding: 15px; }
+        h1 { font-size: 20px; }
+        th, td { display: block; width: 100%; box-sizing: border-box; }
+        th { text-align: left; background-color: #f2f2f2; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>1-5 消防用設備等の設置・点検</h1>
+
+    <div class="intro-box">
+        <span class="box-title">💡 設備は「付けたら終わり」ではない</span>
+        <p>
+            消防用設備は、いざという時に確実に作動しなければ意味がありません。そのため、法律で「設置時の検査」と「設置後の点検」が義務付けられています。
+        </p>
+        <p>
+            この単元では、**「設置届が必要な建物の基準」**と、**「誰が点検を行うのか（資格者か関係者か）」**を整理します。特に点検のルールは試験の超頻出分野です。
+        </p>
+    </div>
+
+    <h3>1. 設置届と検査（工事が終わった後のルール）</h3>
+    <p>
+        防火対象物の<b>関係者</b>は、消防用設備等を設置したとき、その旨を<b>消防長または消防署長</b>に届け出て、検査を受けなければなりません。<br>
+        ただし、すべての建物が対象ではありません。
+    </p>
+
+    <table class="compare-table">
+        <tr>
+            <th colspan="2">検査が必要な防火対象物</th>
+        </tr>
+        <tr>
+            <td width="30%">
+                <b>すべての規模</b><br>
+                （面積に関係なく必要）
+            </td>
+            <td>
+                <ul>
+                    <li><b>特定1階段等防火対象物</b></li>
+                    <li>カラオケボックス、ネットカフェ等</li>
+                    <li>旅館・ホテル・宿泊所</li>
+                    <li>病院・診療所・助産所（入院施設のあるもの）</li>
+                    <li>自力避難困難者入所施設</li>
+                    <li>上記の用途を含む複合用途、地下街、準地下街</li>
+                </ul>
+                <span class="note">※要するに「人が寝泊まりする」や「避難が難しい」建物はすべて対象です。</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>延べ面積<br><span class="red-text">300㎡ 以上</span></b>
+            </td>
+            <td>
+                <ul>
+                    <li><b>特定防火対象物（上記以外）</b><br>（例：デパート、飲食店、入院施設のない診療所など）</li>
+                    <li><b>非特定防火対象物</b><br>（※消防長・署長の指定を受けたものに限る）</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">ここが試験に出る！</span>
+        <p>
+            届出は、設置工事完了から<span class="red-text">4日以内</span>に行います。<br>
+            ※簡易消火用具（水バケツなど）や非常警報器具の設置については、届出・検査は不要です。
+        </p>
+    </div>
+
+    <h3>2. 消防用設備等の点検（維持管理）</h3>
+    <p>
+        設置された設備は、定期的に点検し、その結果を報告する義務があります。<br>
+        点検には<b>「機器点検（6ヶ月ごと）」</b>と<b>「総合点検（1年ごと）」</b>があります。
+    </p>
+
+    <h4>(1) 誰が点検する？（実施者）</h4>
+    <p>
+        ここが一番のポイントです。建物の規模によって「プロ（資格者）に頼むべきか」「自分（関係者）でやっていいか」が分かれます。
+    </p>
+
+    <table class="compare-table">
+        <tr>
+            <th>区分</th>
+            <th>対象となる建物</th>
+        </tr>
+        <tr>
+            <td>
+                <b>消防設備士<br>または<br>消防設備点検資格者</b><br>
+                <span class="red-text">（プロが点検）</span>
+            </td>
+            <td>
+                <ol>
+                    <li><b>特定1階段等防火対象物</b>（すべて）</li>
+                    <li><b>特定防火対象物</b>で、延べ面積 <span class="red-text">1,000㎡ 以上</span></li>
+                    <li><b>非特定防火対象物</b>（消防長指定）で、延べ面積 <span class="red-text">1,000㎡ 以上</span></li>
+                    <li>全域放出方式の不活性ガス消火設備（二酸化炭素）が設置されているもの</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>防火対象物の<br>関係者</b><br>
+                <span class="red-text">（みずから点検OK）</span>
+            </td>
+            <td>
+                <b>上記以外の防火対象物</b><br>
+                <p class="note">
+                    例：延べ面積1,000㎡未満のデパートや、小規模な事務所など。<br>
+                    ※法律上は資格者が必須ではありませんが、実務上は専門知識が必要なためプロに依頼することが多いです。
+                </p>
+            </td>
+        </tr>
+    </table>
+
+    <h4>(2) 報告の期間（消防署への提出）</h4>
+    <p>点検結果を消防長（署長）へ報告する頻度は、建物の用途で決まります。</p>
+    <table class="compare-table">
+        <tr>
+            <th>建物の区分</th>
+            <th>報告の頻度</th>
+            <th>具体例</th>
+        </tr>
+        <tr>
+            <td>
+                <b>特定防火対象物</b>
+            </td>
+            <td>
+                <span class="red-text">1年に1回</span>
+            </td>
+            <td>デパート、ホテル、病院、飲食店など</td>
+        </tr>
+        <tr>
+            <td>
+                <b>非特定防火対象物</b>
+            </td>
+            <td>
+                <span class="red-text">3年に1回</span>
+            </td>
+            <td>共同住宅、学校、工場、事務所など</td>
+        </tr>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">維持台帳</span>
+        <p>
+            点検の結果は、報告するだけでなく、<b>「維持台帳」</b>に記録して保存しておかなければなりません。
+        </p>
+    </div>
+
+    <h3>3. 検定制度（おまけ：製品の品質保証）</h3>
+    <p>
+        消火器や感知器など、重要度の高い設備機器は「検定対象機械器具」として指定されており、<b>「型式適合検定」</b>に合格したものでないと、以下の行為が禁止されています。
+    </p>
+    <ul>
+        <li>販売すること。</li>
+        <li>販売の目的で陳列すること。</li>
+        <li>設置工事に使用すること。</li>
+    </ul>
+    <p>
+        ※合格した製品には「検定合格証」の表示が付きます。
+    </p>
+
+    <div class="quiz-section">
+        <h3>【1-5】 理解度チェックテスト</h3>
+        <p>ここまでの内容が定着しているか、実際の問題形式で確認しましょう。</p>
+        <hr>
+
+        <p><b>問1</b>　消防用設備等の設置届に関する記述として、誤っているものはどれか。</p>
+        <ol>
+            <li>特定1階段等防火対象物に設備を設置した場合は、延べ面積に関係なく届出が必要である。</li>
+            <li>入院施設のある診療所に設備を設置した場合は、延べ面積に関係なく届出が必要である。</li>
+            <li>延べ面積250㎡の飲食店に設備を設置した場合は、届出が必要である。</li>
+            <li>設置届は、工事完了の日から4日以内に消防長または消防署長に届け出なければならない。</li>
+        </ol>
+        
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：3</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>1, 2は正しいです。特定1階段や避難困難者が利用する施設は「すべて」対象です。</li>
+                    <li><b>3が誤りです。</b>飲食店（通常の特定防火対象物）の場合、届出が必要なのは延べ面積<span class="red-text">300㎡以上</span>からです。250㎡なら不要です。</li>
+                    <li>4は正しいです。期限は4日以内です。</li>
+                </ul>
+            </div>
+        </details>
+
+        <hr style="border-top:1px dashed #ddd; margin: 20px 0;">
+
+        <p><b>問2</b>　消防用設備等の点検に関する記述として、正しいものはどれか。</p>
+        <ol>
+            <li>すべての防火対象物において、点検は消防設備士または消防設備点検資格者が行わなければならない。</li>
+            <li>延べ面積500㎡の飲食店（特定防火対象物）の点検は、防火対象物の関係者がみずから行うことができる。</li>
+            <li>機器点検は1年に1回、総合点検は3年に1回行う必要がある。</li>
+            <li>共同住宅の点検結果報告は、1年に1回行わなければならない。</li>
+        </ol>
+
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：2</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>1は誤り。資格者が必要なのは「1,000㎡以上の特定」など一定規模以上の建物です。</li>
+                    <li><b>2が正解です。</b>1,000㎡未満の飲食店は資格者点検の義務対象ではないため、関係者がみずから行うことができます。</li>
+                    <li>3は誤り。機器点検は6ヶ月に1回、総合点検は1年に1回です。</li>
+                    <li>4は誤り。共同住宅（非特定）の報告は3年に1回です。</li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+</div>
+
+<script>
+(() => {
+  const send = () => {
+    const height = document.documentElement.scrollHeight;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "resize", id: "1-5", height }, "*");
+    }
+  };
+  window.addEventListener("load", () => {
+    send();
+    setTimeout(send, 200);
+    setTimeout(send, 600);
+  });
+  window.addEventListener("resize", send);
+})();
+</script>
+</body>
+</html>

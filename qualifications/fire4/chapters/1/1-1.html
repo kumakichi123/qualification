@@ -1,0 +1,549 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4類消防設備士 教科書 | 1-1 防火対象物</title>
+<style>
+    /* --- 基本設定 --- */
+    :root {
+        --main-color: #2c3e50;    /* 濃い紺色（本文・見出し） */
+        --accent-red: #e74c3c;    /* 重要・暗記用（赤） */
+        --accent-bg-red: #fadbd8; /* 特定防火対象物の背景 */
+        --accent-blue: #2980b9;   /* 非特定・解説用（青） */
+        --accent-bg-blue: #d6eaf8;/* 非特定防火対象物の背景 */
+        --bg-color: #fdfbf7;      /* 目に優しい生成り色 */
+        --panel-bg: #ffffff;      /* コンテンツ背景 */
+        --border-color: #ddd;
+    }
+
+    body {
+        font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--main-color);
+        line-height: 1.8;
+        margin: 0;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    /* --- レイアウト枠 --- */
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: var(--panel-bg);
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    /* --- 見出しデザイン --- */
+    h1 {
+        background-color: var(--main-color);
+        color: #fff;
+        padding: 15px 20px;
+        border-radius: 4px;
+        font-size: 24px;
+        margin-bottom: 30px;
+        text-align: center;
+        letter-spacing: 0.05em;
+    }
+
+    h2 {
+        border-bottom: 3px solid var(--main-color);
+        padding-bottom: 5px;
+        margin-top: 50px;
+        font-size: 20px;
+    }
+
+    h3 {
+        border-left: 6px solid var(--accent-red);
+        padding-left: 10px;
+        margin-top: 40px;
+        font-size: 18px;
+        background: linear-gradient(to right, #fef9f9, #fff);
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+    
+    h4 {
+        margin-top: 25px;
+        font-size: 16px;
+        color: var(--main-color);
+        border-bottom: 1px dashed #ccc;
+        padding-bottom: 3px;
+        display: inline-block;
+    }
+
+    /* --- テキスト装飾 --- */
+    p { margin-bottom: 1.5em; }
+    
+    /* 覚えるべき赤字 */
+    .red-text {
+        color: var(--accent-red);
+        font-weight: bold;
+    }
+    
+    /* 強調の太字 */
+    b {
+        color: #000;
+        background: linear-gradient(transparent 70%, #ffeb3b 70%); /* 蛍光ペン風 */
+    }
+    
+    /* 小さな注釈 */
+    .note {
+        font-size: 0.9em;
+        color: #666;
+        margin-left: 1em;
+    }
+
+    /* --- ボックス（導入・ポイント） --- */
+    .intro-box {
+        background-color: #eaf2f8;
+        border: 2px solid #aed6f1;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+    .point-box {
+        background-color: #fef5e7;
+        border: 2px solid #f5b041;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .box-title {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+        color: #d35400;
+    }
+
+    /* --- テーブルデザイン --- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95rem;
+    }
+    
+    th, td {
+        border: 1px solid var(--border-color);
+        padding: 12px 15px;
+        vertical-align: top;
+    }
+
+    /* 比較テーブル */
+    .compare-table th {
+        background-color: #f2f2f2;
+        width: 25%;
+        text-align: center;
+    }
+
+    /* 特定防火対象物のテーブル（赤系） */
+    .specific-table th {
+        background-color: var(--accent-red);
+        color: white;
+        border-color: var(--accent-red);
+    }
+    .specific-table tr:nth-child(odd) { background-color: #fdf2f2; }
+
+    /* 非特定防火対象物のテーブル（青系） */
+    .nonspecific-table th {
+        background-color: var(--accent-blue);
+        color: white;
+        border-color: var(--accent-blue);
+    }
+    .nonspecific-table tr:nth-child(odd) { background-color: #f0f8ff; }
+
+    /* 項番の装飾 */
+    .num-badge {
+        display: inline-block;
+        background: #eee;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 0.85em;
+        margin-right: 5px;
+        font-weight: bold;
+        color: #555;
+        min-width: 45px;
+        text-align: center;
+    }
+
+    /* --- 問題・解説セクション --- */
+    .quiz-section {
+        margin-top: 50px;
+        padding: 20px;
+        background-color: #fff;
+        border: 2px dashed var(--main-color);
+        border-radius: 10px;
+    }
+    
+    details {
+        margin-top: 15px;
+        background-color: #f8f9fa;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    details:hover {
+        background-color: #e9ecef;
+    }
+    summary {
+        font-weight: bold;
+        color: var(--main-color);
+        outline: none;
+    }
+    .answer-box {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ccc;
+        color: #333;
+    }
+
+    /* --- スマホ対応 --- */
+    @media (max-width: 600px) {
+        .container { padding: 15px; }
+        h1 { font-size: 20px; }
+        th, td { display: block; width: 100%; box-sizing: border-box; }
+        th { text-align: left; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>第4類消防設備士 学科試験対策<br><span style="font-size:0.7em">第1章 消防関係法令（共通）</span></h1>
+
+    <h2>1-1 防火対象物</h2>
+
+    <div class="intro-box">
+        <span class="box-title">💡 なぜ「建物の種類」を最初に学ぶのか？</span>
+        <p>
+            消防設備士の学習は、まず建物の種類を区別することから始まります。理由はシンプルです。<br>
+            <b>「建物の種類によって、設置すべき消防設備のルール（厳しさ）が全く違うから」</b>です。
+        </p>
+        <p>
+            例えば、<b>「映画館（暗くて不特定多数がいる）」</b>と<b>「倉庫（特定の従業員しかいない）」</b>では、映画館の方が圧倒的に火災時の危険度が高いため、厳しいルールが課せられます。<br>
+            この単元では、建物を危険度に応じて<span class="red-text">「特定」</span>と<span class="red-text">「非特定」</span>に分類できるようになることが合格への第一歩です。
+        </p>
+    </div>
+
+    <h3>1. 「消防対象物」と「防火対象物」の違い</h3>
+    <p>まず、法律用語の定義です。試験では「どこまでが含まれるか」の違いが問われます。</p>
+
+    <table class="compare-table">
+        <tr>
+            <th>用語</th>
+            <th>定義（含まれるもの）</th>
+            <th>ポイント</th>
+        </tr>
+        <tr>
+            <td>
+                <b>消防対象物</b>
+            </td>
+            <td>
+                山林、舟車、船きょ、ふ頭に繋留された船舶、建築物その他の工作物、<span class="red-text">または物件</span>
+            </td>
+            <td>
+                <b>「消火活動の対象となるもの全て」</b><br>
+                建物だけでなく、燃えてしまう<span class="red-text">「物件（家具、衣類、植木など）」</span>まで含みます。
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span class="red-text">防火対象物</span>
+            </td>
+            <td>
+                山林、舟車、船きょ、ふ頭に繋留された船舶、建築物その他の工作物、<span class="red-text">もしくはこれらに属する物</span>
+            </td>
+            <td>
+                <b>「火災予防（規制）の対象となるもの」</b><br>
+                建物と、その建物に固定されているもの（門、塀、看板など）が対象です。<br>
+                <span class="red-text">※「物件」は含まれません。</span>
+            </td>
+        </tr>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">ここが試験に出る！</span>
+        <ul>
+            <li>家やビルだけでなく、<b>車両（電車・自動車）、船舶、山林</b>なども「防火対象物」に含まれます。</li>
+            <li><b>関係者</b>とは、<span class="red-text">「所有者」「管理者」「占有者」</span>の3者を指します。</li>
+        </ul>
+    </div>
+
+    <h3>2. 防火対象物の詳細分類（消防法施行令別表第1）</h3>
+    <p>
+        防火対象物は、利用者の特徴や火災時の危険度によって、大きく2つに分類されます。<br>
+        特に<b>「特定防火対象物（不特定多数が出入りする場所）」</b>を優先して覚えましょう。
+    </p>
+
+    <h4>(1) 特定防火対象物（ルールが厳しい）</h4>
+    <p>不特定多数の人が出入りする、または<b>避難が困難な人が利用する</b>建物です。</p>
+
+    <table class="specific-table">
+        <thead>
+            <tr>
+                <th colspan="2">特定防火対象物（危険度が高い）</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td width="20%"><span class="num-badge">1項</span></td>
+                <td>劇場、映画館、演芸場、観覧場</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">2項</span></td>
+                <td>キャバレー、<b>遊技場</b>、カラオケボックス、ダンスホール</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">3項</span></td>
+                <td>待合、料理店、<span class="red-text">飲食店</span></td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">4項</span></td>
+                <td><span class="red-text">百貨店</span>、マーケット、物品販売店舗</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">5項イ</span></td>
+                <td><span class="red-text">旅館、ホテル</span>、宿泊所</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">6項</span></td>
+                <td>
+                    <b>ここが試験の山場です。福祉施設の細かい区分に注意！</b><br>
+                    イ：<span class="red-text">病院、診療所、助産所</span>（※入院施設が<b>ある</b>もの）<br>
+                    ロ：老人短期入所施設、養護老人ホーム、救護施設（※自力避難困難者が入所するもの）<br>
+                    ハ：老人デイサービスセンター、保育所（※ロ以外の社会福祉施設）<br>
+                    ニ：<span class="red-text">幼稚園、特別支援学校</span>
+                </td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">9項イ</span></td>
+                <td><span class="red-text">蒸気浴場（サウナ）</span>、熱気浴場</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">16項イ</span></td>
+                <td><span class="red-text">特定用途複合用途防火対象物</span><br><span class="note">（建物の一部に、上記の飲食店や店舗などを含む雑居ビル）</span></td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">16の2</span></td>
+                <td><span class="red-text">地下街</span></td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">16の3</span></td>
+                <td><span class="red-text">準地下街</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">🏥 病院・福祉施設の分類ポイント</span>
+        <p>「病院」や「診療所」は、入院設備の有無で扱いが変わる場合がありますが、<b>1-1の分類（項判定）においては全て「特定防火対象物（6項）」</b>です。</p>
+        <ul>
+            <li><b>入院施設あり</b>（6項イ）：スプリンクラー等の設置基準が非常に厳しい。</li>
+            <li><b>入院施設なし</b>（6項イ）：規制は比較的緩いが、特定防火対象物であることに変わりはない。</li>
+        </ul>
+    </div>
+
+    <h4>(2) 非特定防火対象物（ルールが比較的緩やか）</h4>
+    <p>特定の決まった人（関係者、住人など）が利用する建物です。</p>
+
+    <table class="nonspecific-table">
+        <thead>
+            <tr>
+                <th colspan="2">非特定防火対象物（特定の人が利用）</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td width="20%"><span class="num-badge">5項ロ</span></td>
+                <td>寄宿舎、<span class="red-text">共同住宅（マンション・アパート）</span></td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">7項</span></td>
+                <td><span class="red-text">学校</span>（小学校・中学校・高等学校・大学・専修学校）</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">8項</span></td>
+                <td><span class="red-text">図書館</span>、博物館、美術館</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">9項ロ</span></td>
+                <td>公衆浴場（銭湯など）</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">10項</span></td>
+                <td>車両の停車場（駅）、船舶・航空機の発着場</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">11項</span></td>
+                <td>神社、寺院、教会</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">12項</span></td>
+                <td>工場、作業場、映画スタジオ、テレビスタジオ</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">13項</span></td>
+                <td>駐車場、格納庫</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">14項</span></td>
+                <td>倉庫</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">15項</span></td>
+                <td><span class="red-text">事務所</span>（オフィスビル）、銀行</td>
+            </tr>
+            <tr>
+                <td><span class="num-badge">17項</span></td>
+                <td>重要文化財</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">【要注意】試験によく出る「ひっかけ」パターン</span>
+        <ul>
+            <li><b>幼稚園・保育所</b>は<span class="red-text">「特定」</span>　⇔　<b>小学校・中学校</b>は<span class="red-text">「非特定」</span></li>
+            <li><b>ホテル</b>は<span class="red-text">「特定」</span>　⇔　<b>共同住宅（マンション）</b>は<span class="red-text">「非特定」</span></li>
+            <li><b>蒸気浴場（サウナ）</b>は<span class="red-text">「特定」</span>　⇔　<b>公衆浴場（銭湯）</b>は<span class="red-text">「非特定」</span></li>
+        </ul>
+    </div>
+
+    <h3>3. 複合用途防火対象物（雑居ビルなど）</h3>
+    <p>
+        1つの建物の中に、異なる2つ以上の用途（例：1階が飲食店、2階から上がマンション）が入っている建物を<b>複合用途防火対象物</b>（16項）といいます。
+    </p>
+
+    <h4>(1) 特定用途複合用途防火対象物（16項イ）</h4>
+    <p>建物の一部に「特定防火対象物（飲食店や店舗など）」が入っているもの。</p>
+    <ul>
+        <li><b>原則</b>：建物全体が<span class="red-text">特定防火対象物</span>とみなされ、厳しい規制がかかります。</li>
+        <li><b>例</b>：1階がコンビニ、2階が事務所のビルなど。</li>
+    </ul>
+
+    <h4>(2) みなし規定（従属的な用途）</h4>
+    <p>
+        管理権原が同じで、主たる用途に従属していると認められる場合は、複合用途ではなく<b>主たる用途の防火対象物</b>として扱われます。
+    </p>
+    <ul>
+        <li><b>例1</b>：病院の中にある売店・食堂 → 全体で<b>「病院（6項イ）」</b>とみなす。</li>
+        <li><b>例2</b>：学校の中にある購買部 → 全体で<b>「学校（7項）」</b>とみなす。</li>
+    </ul>
+
+    <h3>4. 地下街・準地下街・特定1階段等</h3>
+    <p>特殊な形態の防火対象物についても定義を押さえておきましょう。</p>
+
+    <table class="compare-table">
+        <tr>
+            <th>種類</th>
+            <th>定義と特徴</th>
+        </tr>
+        <tr>
+            <td>
+                <b>地下街</b><br>
+                <small>（16の2項）</small>
+            </td>
+            <td>
+                地下の工作物内に設けられた店舗、事務所その他これらに類する施設で、<b>地下道（公共の通路）</b>に面して設けられたもの。<br>
+                <span class="red-text">※必ず「特定防火対象物」になります。</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>準地下街</b><br>
+                <small>（16の3項）</small>
+            </td>
+            <td>
+                建築物の地階（地下室）で、<b>地下道</b>に面して設けられたもの。<br>
+                （地下街とビルの地下がつながっているイメージ）<br>
+                <span class="red-text">※必ず「特定防火対象物」になります。</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>特定1階段等<br>防火対象物</b>
+            </td>
+            <td>
+                <b>【非常に危険な建物】</b><br>
+                特定用途部分（飲食店など）が、避難階以外の階（地下や3階以上）にあり、避難階段が<b>屋内階段1つしかない</b>もの。<br>
+                ※小規模な雑居ビル火災で被害が拡大しやすいため、最も厳しい点検・設置基準が課せられます。
+            </td>
+        </tr>
+    </table>
+
+    <div class="quiz-section">
+        <h3>【1-1】 理解度チェックテスト</h3>
+        <p>ここまでの内容が定着しているか、実際の問題形式で確認しましょう。</p>
+        <hr>
+
+        <p><b>問1</b>　消防法令における用語に関する記述について、誤っているものはどれか。</p>
+        <ol>
+            <li>防火対象物には、建築物だけでなく、車両や船舶も含まれる。</li>
+            <li>関係者とは、防火対象物の所有者、管理者、占有者をいう。</li>
+            <li>不特定多数の者が出入りする防火対象物を、非特定防火対象物という。</li>
+            <li>複合用途防火対象物とは、防火対象物の用途が2つ以上供されているものをいう。</li>
+        </ol>
+        
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：3</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li><b>3が誤りです。</b>不特定多数の者が出入りする防火対象物は<span class="red-text">「特定防火対象物」</span>といいます。「非特定」は特定の人が利用するものです。</li>
+                    <li>1は正しい記述です。舟車（車両含む）も防火対象物です。</li>
+                    <li>2は正しい記述です。所有者・管理者・占有者の3者です。</li>
+                </ul>
+            </div>
+        </details>
+
+        <hr style="border-top:1px dashed #ddd; margin: 20px 0;">
+
+        <p><b>問2</b>　次のうち、特定防火対象物のみからなる組合せはどれか。</p>
+        <ol>
+            <li>病院、地下街、事務所</li>
+            <li>ホテル、共同住宅、百貨店</li>
+            <li>幼稚園、保育所、小学校</li>
+            <li>映画館、カラオケボックス、遊技場</li>
+        </ol>
+
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：4</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>1は誤り。「事務所」は(15)項の<span class="red-text">非特定</span>防火対象物です。</li>
+                    <li>2は誤り。「共同住宅」は(5)項ロの<span class="red-text">非特定</span>防火対象物です。</li>
+                    <li>3は誤り。「小学校」は(7)項の<span class="red-text">非特定</span>防火対象物です。（幼稚園・保育所は特定です）</li>
+                    <li><b>4が正解です。</b>すべて<span class="red-text">特定防火対象物</span>（1項イ、2項イ、2項ロ）です。</li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+</div>
+<script>
+(() => {
+    const send = () => {
+        const height = document.documentElement.scrollHeight;
+        if (window.parent && window.parent !== window) {
+            window.parent.postMessage({ type: "resize", id: "1-1", height }, "*");
+        }
+    };
+    window.addEventListener("load", () => {
+        send();
+        setTimeout(send, 200);
+        setTimeout(send, 600);
+    });
+    window.addEventListener("resize", send);
+})();
+</script>
+</body>
+</html>

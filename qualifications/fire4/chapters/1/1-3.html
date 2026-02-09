@@ -1,0 +1,488 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4類消防設備士 教科書 | 1-3 防火管理制度</title>
+<style>
+    /* --- 基本設定 --- */
+    :root {
+        --main-color: #2c3e50;    /* 濃い紺色 */
+        --accent-red: #e74c3c;    /* 重要・暗記用（赤） */
+        --accent-bg-red: #fadbd8; 
+        --accent-blue: #2980b9;   /* 解説用（青） */
+        --accent-bg-blue: #d6eaf8;
+        --bg-color: #fdfbf7;      /* 生成り色 */
+        --panel-bg: #ffffff;      
+        --border-color: #ddd;
+    }
+
+    body {
+        font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--main-color);
+        line-height: 1.8;
+        margin: 0;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: var(--panel-bg);
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+        background-color: var(--main-color);
+        color: #fff;
+        padding: 15px 20px;
+        border-radius: 4px;
+        font-size: 24px;
+        margin-bottom: 30px;
+        text-align: center;
+        letter-spacing: 0.05em;
+    }
+
+    h2 {
+        border-bottom: 3px solid var(--main-color);
+        padding-bottom: 5px;
+        margin-top: 50px;
+        font-size: 20px;
+    }
+
+    h3 {
+        border-left: 6px solid var(--accent-red);
+        padding-left: 10px;
+        margin-top: 40px;
+        font-size: 18px;
+        background: linear-gradient(to right, #fef9f9, #fff);
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+    
+    h4 {
+        margin-top: 25px;
+        font-size: 16px;
+        color: var(--main-color);
+        border-bottom: 1px dashed #ccc;
+        padding-bottom: 3px;
+        display: inline-block;
+        font-weight: bold;
+    }
+
+    p { margin-bottom: 1.5em; }
+    
+    .red-text { color: var(--accent-red); font-weight: bold; }
+    b { color: #000; background: linear-gradient(transparent 70%, #ffeb3b 70%); }
+    .note { font-size: 0.9em; color: #666; margin-left: 1em; }
+
+    /* --- ボックス --- */
+    .intro-box {
+        background-color: #eaf2f8;
+        border: 2px solid #aed6f1;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+    .point-box {
+        background-color: #fef5e7;
+        border: 2px solid #f5b041;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .danger-box {
+        background-color: #fff5f5;
+        border: 2px solid #ffcccc;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .box-title {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+        color: #d35400;
+    }
+
+    /* --- テーブル --- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95rem;
+    }
+    th, td {
+        border: 1px solid var(--border-color);
+        padding: 12px 15px;
+        vertical-align: top;
+    }
+    .compare-table th {
+        background-color: #f2f2f2;
+        width: 25%;
+        text-align: center;
+        font-weight: bold;
+    }
+    /* 強調用テーブルヘッダー */
+    .highlight-th {
+        background-color: var(--accent-bg-blue);
+        color: var(--main-color);
+    }
+
+    /* --- 問題・解説 --- */
+    .quiz-section {
+        margin-top: 50px;
+        padding: 20px;
+        background-color: #fff;
+        border: 2px dashed var(--main-color);
+        border-radius: 10px;
+    }
+    details {
+        margin-top: 15px;
+        background-color: #f8f9fa;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    details:hover { background-color: #e9ecef; }
+    summary { font-weight: bold; color: var(--main-color); outline: none; }
+    .answer-box {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ccc;
+        color: #333;
+    }
+
+    /* --- スマホ対応 --- */
+    @media (max-width: 600px) {
+        .container { padding: 15px; }
+        h1 { font-size: 20px; }
+        th, td { display: block; width: 100%; box-sizing: border-box; }
+        th { text-align: left; background-color: #f2f2f2; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>1-3 防火管理制度</h1>
+
+    <div class="intro-box">
+        <span class="box-title">💡 建物には「防火の責任者」が必要</span>
+        <p>
+            1-1で建物の種類、1-2で消防署の権限を学びました。しかし、消防署の人が毎日見回りに来るわけにはいきません。<br>
+            そこで、建物のオーナーは自分たちの手で火災を防ぐために、専門知識を持ったリーダーを指名する必要があります。このリーダーを<b>「防火管理者」</b>といいます。
+        </p>
+        <p>
+            この単元では、<b>「どんな建物に防火管理者が必要か（人数の基準）」</b>と、さらに厳しい基準である<b>「防火対象物点検」</b>について学びます。
+        </p>
+    </div>
+
+    <h3>1. 責任の所在と役割分担</h3>
+    <p>法律用語としての「選ぶ人」と「やる人」の違いを明確に区別しましょう。</p>
+
+    <table class="compare-table">
+        <tr>
+            <th>役割名</th>
+            <th>定義と業務</th>
+        </tr>
+        <tr>
+            <td>
+                <b>管理権原者</b><br>
+                <small>（かんりけんげんしゃ）</small>
+            </td>
+            <td>
+                <b>【選ぶ人・トップ】</b><br>
+                建物の管理について正当な権原を持つ人（所有者、社長、店長など）。<br>
+                <span class="red-text">※防火管理者を選任し、消防署長へ届け出る義務があります。</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>防火管理者</b><br>
+                <small>（ぼうかかんりしゃ）</small>
+            </td>
+            <td>
+                <b>【やる人・リーダー】</b><br>
+                管理権原者から選任され、実際の防火管理業務を行う人。<br>
+                <span class="red-text">※消防計画の作成や、消火・避難訓練を実施します。</span>
+            </td>
+        </tr>
+    </table>
+
+    <h3>2. 防火管理者の選任基準（収容人員）</h3>
+    <p>
+        すべての建物に防火管理者が必要なわけではありません。<br>
+        建物を利用する人の数（<b>収容人員</b>）が、一定の基準を超えた場合に義務が発生します。
+    </p>
+
+    <table class="compare-table">
+        <tr>
+            <th>建物の区分</th>
+            <th>選任が必要な収容人員</th>
+            <th>覚え方</th>
+        </tr>
+        <tr>
+            <td>
+                <b>自力避難困難者入所施設</b><br>
+                <small>（老人ホーム、障害者支援施設など）</small><br>
+                <span class="note">※6項ロ、ハ等</span>
+            </td>
+            <td>
+                <span class="red-text">10人 以上</span>
+            </td>
+            <td>
+                一番厳しい。<br>
+                お年寄りなどは10人でも大変。
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>特定防火対象物</b><br>
+                <small>（デパート、ホテル、病院、飲食店など）</small>
+            </td>
+            <td>
+                <span class="red-text">30人 以上</span>
+            </td>
+            <td>
+                不特定多数がいる。<br>
+                30人集まれば危険。
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>非特定防火対象物</b><br>
+                <small>（共同住宅、学校、工場、事務所など）</small>
+            </td>
+            <td>
+                <span class="red-text">50人 以上</span>
+            </td>
+            <td>
+                いつものメンバー。<br>
+                50人まではセーフ。
+            </td>
+        </tr>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">収容人員のカウント方法</span>
+        <ul>
+            <li>従業員だけでなく、<b>居住者、利用客、入院患者などを含めた総数</b>です。</li>
+            <li>「特定防火対象物」は、出入りするお客さんの数も含んで計算します。</li>
+        </ul>
+    </div>
+
+    <h3>3. 資格の種類（甲種・乙種）</h3>
+    <p>
+        防火管理者の資格には「甲種」と「乙種」があり、建物の規模や用途によって、どちらの資格が必要かが決まります。
+    </p>
+
+    <h4>(1) 甲種防火管理者が必要な建物（大規模・高リスク）</h4>
+    <table>
+        <tr>
+            <th class="highlight-th">建物の用途</th>
+            <th class="highlight-th">延べ面積の基準</th>
+        </tr>
+        <tr>
+            <td>
+                <b>特定防火対象物</b><br>
+                <small>（デパート、病院、飲食店など）</small>
+            </td>
+            <td>
+                延べ面積 <span class="red-text">300㎡ 以上</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>非特定防火対象物</b><br>
+                <small>（共同住宅、学校、工場など）</small>
+            </td>
+            <td>
+                延べ面積 <span class="red-text">500㎡ 以上</span>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                ※自力避難困難者入所施設（6項ロ等）は、面積に関係なく<b>すべて甲種</b>が必要です。
+            </td>
+        </tr>
+    </table>
+
+    <h4>(2) 乙種防火管理者でよい建物（小規模）</h4>
+    <p>
+        上記の基準（300㎡や500㎡）<b>未満</b>の比較的小さな建物では、<b>「乙種」</b>（または甲種）の資格で防火管理者になれます。
+    </p>
+
+    <h3>4. 防火管理者の業務内容</h3>
+    <p>特に<b>「消防計画の作成」</b>が最重要業務です。</p>
+    <ol>
+        <li><b>消防計画</b>の作成・届出（※消防署長へ提出）</li>
+        <li>消火、通報及び避難の<b>訓練</b>の実施</li>
+        <li>消防用設備等の点検・整備の監督</li>
+        <li>火気の使用、取扱いの監督</li>
+        <li>収容人員の管理</li>
+    </ol>
+
+    <h3>5. 防火対象物点検</h3>
+    <p>
+        防火管理者の選任とは別に、建物の防火管理状況をプロにチェックしてもらい、報告する制度です。<br>
+    </p>
+
+    <div class="danger-box">
+        <span class="box-title" style="color:#c0392b;">特定1階段等防火対象物とは？</span>
+        <p>
+            小規模な雑居ビル火災で、逃げ場がなく被害が拡大した事故を受けて作られた区分です。<br>
+            以下の条件をすべて満たす、<b>「逃げるのが非常に難しい建物」</b>を指します。
+        </p>
+        <ul>
+            <li><b>用途</b>：特定防火対象物（お店など）がある。</li>
+            <li><b>階数</b>：そのお店などが、<b>地下層</b> または <b>3階以上</b> にある。</li>
+            <li><b>階段</b>：その階から避難層（1階）に通じる<b>屋内階段が1つしかない</b>。</li>
+        </ul>
+    </div>
+
+    <h4>(1) 点検が必要な建物（報告義務）</h4>
+    <p>
+        原則として<b>「1年に1回」</b>点検し、消防署長へ報告します。
+    </p>
+
+    <table class="compare-table">
+        <tr>
+            <th>対象建物</th>
+            <th>条件（収容人員）</th>
+        </tr>
+        <tr>
+            <td>
+                <b>特定1階段等防火対象物</b><br>
+                <span class="red-text">（避難困難者施設がある場合）</span>
+            </td>
+            <td>
+                <b>10人 以上</b><br>
+                <span class="note">※最も厳しい基準</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>特定1階段等防火対象物</b><br>
+                <small>（雑居ビルなど）</small>
+            </td>
+            <td>
+                <b>30人 以上</b><br>
+                <span class="note">※30人以上の雑居ビルは要注意</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>特定防火対象物</b><br>
+                <small>（デパート、ホテルなど）</small>
+            </td>
+            <td>
+                <b>300人 以上</b><br>
+                <span class="note">※大規模なもの</span>
+            </td>
+        </tr>
+    </table>
+
+    <h4>(2) 誰が点検する？</h4>
+    <p>
+        <b>防火対象物点検資格者</b><br>
+        <span class="note">※「消防設備士」や「防火管理者」の資格だけでは、この点検はできません。</span>
+    </p>
+
+    <div class="point-box">
+        <span class="box-title">優良認定（特例認定）</span>
+        <p>
+            点検の結果、3年間ずっと優良であると消防署長に認められた場合、点検報告の義務が<b>3年間免除</b>されます。<br>
+            この場合、建物に<b>「防火優良証（防火セイフティマーク）」</b>を表示できます。
+        </p>
+    </div>
+
+    <h3>6. 統括防火管理・防災管理</h3>
+    <ul>
+        <li><b>統括防火管理者</b>：<br>
+            雑居ビルや地下街など、複数のテナント（管理権原者）が入っている建物で、全体をまとめるリーダー。
+        </li>
+        <li><b>防災管理者</b>（ぼうさいかんりしゃ）：<br>
+            超高層ビル（高さ31m以上で延べ面積等の条件あり）などで必要。<br>
+            火災だけでなく、地震や毒性ガスなどの災害にも対応します。
+        </li>
+    </ul>
+
+    <div class="quiz-section">
+        <h3>【1-3】 理解度チェックテスト</h3>
+        <p>ここまでの内容が定着しているか、実際の問題形式で確認しましょう。</p>
+        <hr>
+
+        <p><b>問1</b>　防火管理者の選任に関する記述として、法令上、正しいものはどれか。</p>
+        <ol>
+            <li>収容人員20人の飲食店（特定防火対象物）には、防火管理者を選任しなければならない。</li>
+            <li>収容人員40人の共同住宅（非特定防火対象物）には、防火管理者を選任しなければならない。</li>
+            <li>収容人員15人の老人短期入所施設（避難困難者が利用する施設）には、防火管理者を選任しなければならない。</li>
+            <li>収容人員40人の図書館（非特定防火対象物）には、防火管理者を選任しなければならない。</li>
+        </ol>
+        
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：3</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>1は誤り。特定防火対象物（飲食店）の基準は<span class="red-text">30人以上</span>です。</li>
+                    <li>2は誤り。非特定防火対象物（共同住宅）の基準は<span class="red-text">50人以上</span>です。</li>
+                    <li><b>3が正解です。</b>老人短期入所施設などの自力避難困難者が入所する施設は、基準が厳しく<span class="red-text">10人以上</span>で必要になります。</li>
+                    <li>4は誤り。図書館は非特定なので、基準は50人以上です。</li>
+                </ul>
+            </div>
+        </details>
+
+        <hr style="border-top:1px dashed #ddd; margin: 20px 0;">
+
+        <p><b>問2</b>　防火対象物点検資格者に点検させなければならない防火対象物は、次のうちどれか。</p>
+        <ol>
+            <li>収容人員が200人の病院（特定防火対象物）</li>
+            <li>収容人員が40人の雑居ビル（特定1階段等防火対象物）</li>
+            <li>収容人員が400人の共同住宅（非特定防火対象物）</li>
+            <li>収容人員が50人の飲食店（特定防火対象物、特定1階段等ではない）</li>
+        </ol>
+
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：2</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>1は誤り。通常の特定防火対象物は、収容人員<span class="red-text">300人以上</span>で点検が必要です。</li>
+                    <li><b>2が正解です。</b>特定1階段等防火対象物（危険なビル）は、収容人員<span class="red-text">30人以上</span>で点検が必要です。</li>
+                    <li>3は誤り。非特定防火対象物は、点検報告の義務はありません。</li>
+                    <li>4は誤り。通常の特定防火対象物は300人以上で必要です。</li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+</div>
+
+<script>
+(() => {
+  const send = () => {
+    const height = document.documentElement.scrollHeight;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "resize", id: "1-3", height }, "*");
+    }
+  };
+  window.addEventListener("load", () => {
+    send();
+    setTimeout(send, 200);
+    setTimeout(send, 600);
+  });
+  window.addEventListener("resize", send);
+})();
+</script>
+</body>
+</html>
