@@ -53,47 +53,31 @@
       letter-spacing: 0.05em;
     }
 
-    .section-block {
-      margin-top: 40px;
+    ul.section-list {
+      list-style: none;
+      padding: 0;
+      margin: 24px 0 0;
     }
-
-    .section-divider {
-      border: 0;
-      border-top: 2px dashed #ddd;
-      margin: 40px 0;
+    ul.section-list li {
+      margin: 12px 0;
     }
-
-    .sec-nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin: 14px 0;
-      font-size: 0.95rem;
-    }
-
-    .sec-nav a {
+    ul.section-list a {
       color: var(--main-color);
-      text-decoration: none;
       font-weight: bold;
-      padding: 8px 12px;
+      text-decoration: none;
+      padding: 10px 12px;
       border: 1px solid var(--border-color);
-      border-radius: 6px;
-      background: #f7f7f7;
+      border-radius: 8px;
+      display: inline-block;
+      background: #f8f8f8;
     }
-
-    .sec-nav a:hover {
+    ul.section-list a:hover {
       background: #eee;
     }
 
     @media (max-width: 600px) {
-      .book {
-        padding: 15px;
-      }
-
-      .book-header h1 {
-        font-size: 20px;
-      }
+      .book { padding: 15px; }
+      .book-header h1 { font-size: 20px; }
     }
   </style>
 </head>
@@ -103,80 +87,15 @@
       <p class="series">第4類消防設備士 初学者向け教科書</p>
       <h1>第1章 消防関係法令（共通）</h1>
     </header>
-    <div id="chap-body" aria-live="polite">
-      読み込み中…
-    </div>
+    <p>読む節を選んでください。</p>
+    <ul class="section-list">
+      <li><a href="1-1.html">1-1 防火対象物</a></li>
+      <li><a href="1-2.html">1-2 火災予防</a></li>
+      <li><a href="1-3.html">1-3 防火管理制度</a></li>
+      <li><a href="1-4.html">1-4 消防用設備等の種類と構造</a></li>
+      <li><a href="1-5.html">1-5 消防用設備等の設置・点検</a></li>
+    </ul>
   </main>
-  <script>
-    (() => {
-      const sectionIds = ["1-1", "1-2", "1-3", "1-4", "1-5"];
-      const container = document.getElementById("chap-body");
-
-      const navLinks = (idx) => {
-        const prev = idx > 0 ? sectionIds[idx - 1] : null;
-        const next = idx < sectionIds.length - 1 ? sectionIds[idx + 1] : null;
-        const link = (id, label) =>
-          id ? `<a href="#sec-${id}">${label}</a>` : '<span></span>';
-        return `
-          <nav class="sec-nav">
-            ${link(prev, "← 前の節")}
-            ${link(next, "次の節 →")}
-          </nav>
-        `;
-      };
-
-      const load = async () => {
-        try {
-          container.textContent = "読み込み中…";
-          let styleInjected = false;
-          const frag = document.createDocumentFragment();
-
-          for (let i = 0; i < sectionIds.length; i++) {
-            const id = sectionIds[i];
-            const res = await fetch(`${id}.html`);
-            const html = await res.text();
-            const doc = new DOMParser().parseFromString(html, "text/html");
-
-            if (!styleInjected) {
-              const style = doc.querySelector("style");
-              if (style) {
-                document.head.appendChild(style.cloneNode(true));
-              }
-              styleInjected = true;
-            }
-
-            const inner = doc.querySelector(".container");
-            if (!inner) continue;
-
-            const sec = document.createElement("section");
-            sec.id = `sec-${id}`;
-            sec.className = "section-block";
-            sec.innerHTML = `
-              ${navLinks(i)}
-              ${inner.innerHTML}
-              ${navLinks(i)}
-            `;
-            frag.appendChild(sec);
-
-            if (i < sectionIds.length - 1) {
-              const hr = document.createElement("hr");
-              hr.className = "section-divider";
-              frag.appendChild(hr);
-            }
-          }
-
-          container.innerHTML = "";
-          container.appendChild(frag);
-          // ページ先頭に戻す
-          location.hash = location.hash || "#sec-1-1";
-        } catch (e) {
-          console.error(e);
-          container.textContent = "読み込みに失敗しました";
-        }
-      };
-
-      load();
-    })();
-  </script>
 </body>
 </html>
+
