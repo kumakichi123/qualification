@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4類消防設備士 教科書 | 1-6 消防設備士・防炎・危険物</title>
+<style>
+    /* --- 基本設定 --- */
+    :root {
+        --main-color: #2c3e50;
+        --accent-red: #e74c3c;
+        --accent-bg-red: #fadbd8; 
+        --accent-blue: #2980b9;
+        --accent-bg-blue: #d6eaf8;
+        --bg-color: #fdfbf7;
+        --panel-bg: #ffffff;
+        --border-color: #ddd;
+    }
+
+    body {
+        font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--main-color);
+        line-height: 1.8;
+        margin: 0;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: var(--panel-bg);
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+        background-color: var(--main-color);
+        color: #fff;
+        padding: 15px 20px;
+        border-radius: 4px;
+        font-size: 24px;
+        margin-bottom: 30px;
+        text-align: center;
+        letter-spacing: 0.05em;
+    }
+
+    h2 {
+        border-bottom: 3px solid var(--main-color);
+        padding-bottom: 5px;
+        margin-top: 50px;
+        font-size: 20px;
+    }
+
+    h3 {
+        border-left: 6px solid var(--accent-red);
+        padding-left: 10px;
+        margin-top: 40px;
+        font-size: 18px;
+        background: linear-gradient(to right, #fef9f9, #fff);
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+    
+    h4 {
+        margin-top: 25px;
+        font-size: 16px;
+        color: var(--main-color);
+        border-bottom: 1px dashed #ccc;
+        padding-bottom: 3px;
+        display: inline-block;
+        font-weight: bold;
+    }
+
+    p { margin-bottom: 1.5em; }
+    .red-text { color: var(--accent-red); font-weight: bold; }
+    b { color: #000; background: linear-gradient(transparent 70%, #ffeb3b 70%); }
+    .note { font-size: 0.9em; color: #666; margin-left: 1em; }
+
+    /* --- ボックス類 --- */
+    .intro-box {
+        background-color: #eaf2f8;
+        border: 2px solid #aed6f1;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+    .point-box {
+        background-color: #fef5e7;
+        border: 2px solid #f5b041;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .box-title {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+        color: #d35400;
+    }
+
+    /* --- テーブル --- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95rem;
+    }
+    th, td {
+        border: 1px solid var(--border-color);
+        padding: 12px 15px;
+        vertical-align: top;
+    }
+    .compare-table th {
+        background-color: #f2f2f2;
+        width: 25%;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    /* --- 問題・解説 --- */
+    .quiz-section {
+        margin-top: 50px;
+        padding: 20px;
+        background-color: #fff;
+        border: 2px dashed var(--main-color);
+        border-radius: 10px;
+    }
+    details {
+        margin-top: 15px;
+        background-color: #f8f9fa;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    details:hover { background-color: #e9ecef; }
+    summary { font-weight: bold; color: var(--main-color); outline: none; }
+    .answer-box {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ccc;
+        color: #333;
+    }
+
+    /* --- スマホ対応 --- */
+    @media (max-width: 600px) {
+        .container { padding: 15px; }
+        h1 { font-size: 20px; }
+        th, td { display: block; width: 100%; box-sizing: border-box; }
+        th { text-align: left; background-color: #f2f2f2; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>1-6 消防設備士・防炎・危険物</h1>
+
+    <div class="intro-box">
+        <span class="box-title">💡 法令（共通）のラストスパート</span>
+        <p>
+            第1章の前半戦最後となるこの単元では、3つの重要なテーマをまとめて学習します。
+        </p>
+        <ol>
+            <li><b>消防設備士制度</b>：資格を取った後の義務（講習など）。</li>
+            <li><b>防炎規制</b>：燃えにくいカーテンが必要な場所。</li>
+            <li><b>危険物</b>：ガソリンなどを扱う時の分類とルール。</li>
+        </ol>
+        <p>
+            特に「危険物」は、第4類消防設備士の実務でも関わりが深く、覚えるべき用語が多いので重点的に解説します。
+        </p>
+    </div>
+
+    <h2>1. 消防設備士制度</h2>
+    <p>
+        みなさんがこれから取得する「消防設備士」の資格に関するルールです。<br>
+        特に<b>「免状の手続き」</b>と<b>「講習の受講期限」</b>は試験に必ず出ます。
+    </p>
+
+    <h3>(1) 業務独占と資格の種類</h3>
+    <table class="compare-table">
+        <tr>
+            <th>種類</th>
+            <th>できること（業務範囲）</th>
+        </tr>
+        <tr>
+            <td>
+                <b>甲種</b><br>
+                （こうしゅ）
+            </td>
+            <td>
+                消防用設備等の<span class="red-text">工事</span>、整備、点検
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>乙種</b><br>
+                （おつしゅ）
+            </td>
+            <td>
+                消防用設備等の<span class="red-text">整備</span>、点検<br>
+                <span class="note">※工事はできません。</span>
+            </td>
+        </tr>
+    </table>
+
+    <h3>(2) 消防設備士の義務</h3>
+    <ul>
+        <li><b>免状の携帯</b>：業務に従事するときは、常に免状を携帯しなければなりません。</li>
+        <li><b>誠実義務</b>：業務を誠実に行い、設備の質の向上に努めなければなりません。</li>
+        <li><b>講習の受講義務</b>：
+            <br>免状交付を受けた日以後、最初の4月1日から<span class="red-text">2年以内</span>
+            <br>・2回目以降：前回の講習を受けた日以後、最初の4月1日から<span class="red-text">5年以内</span>
+        </li>
+    </ul>
+
+    <h3>(3) 免状の手続き（申請先・期限）</h3>
+    <p>免状に関する手続きは、すべて<b>「都道府県知事」</b>に対して行います（消防署長ではありません）。</p>
+    <table class="compare-table">
+        <tr>
+            <th>手続き</th>
+            <th>理由・条件</th>
+            <th>申請先</th>
+        </tr>
+        <tr>
+            <td><b>書換え</b></td>
+            <td>
+                名前や本籍が変わったとき。<br>
+                <span class="note">※住所変更だけなら書換え不要（届出のみ）。</span>
+            </td>
+            <td>
+                交付を受けた知事<br>
+                または<br>
+                居住地・勤務地の知事
+            </td>
+        </tr>
+        <tr>
+            <td><b>再交付</b></td>
+            <td>
+                亡失（なくした）、滅失、汚損、破損したとき。
+            </td>
+            <td>
+                <span class="red-text">交付を受けた知事</span><br>
+                または書換えをした知事<br>
+                <span class="note">※居住地等の知事にはできません。</span>
+            </td>
+        </tr>
+    </table>
+    <div class="point-box">
+        <span class="box-title">亡失した免状を発見した場合</span>
+        <p>
+            再交付を受けた後に、なくしたはずの古い免状が出てきた場合は、発見した日から<span class="red-text">10日以内</span>に、再交付を受けた知事へ提出（返納）しなければなりません。
+        </p>
+    </div>
+
+    <h2>2. 防炎（ぼうえん）規制</h2>
+    <p>
+        高層ビルや地下街などでは、燃えにくい<b>「防炎物品」</b>の使用が義務付けられています。
+    </p>
+
+    <h3>(1) 防炎防火対象物（どこで必要か？）</h3>
+    <ul>
+        <li><b>高層建築物</b>（高さ31mを超えるもの）</li>
+        <li><b>地下街</b></li>
+        <li><b>特定防火対象物</b>（不特定多数が集まる場所：デパート、ホテル、病院、飲食店など）</li>
+        <li>工事中の建築物（工事用シートなど）</li>
+        <li>テレビスタジオ、映画スタジオ</li>
+    </ul>
+
+    <h3>(2) 防炎対象物品（何が対象か？）</h3>
+    <p>
+        <b>カーテン、布製ブラインド、じゅうたん</b>、展示用合板、舞台のどん帳、工事用シートなど。<br>
+        <span class="red-text">※「寝具（布団）」は防炎対象物品に含まれません。</span>
+    </p>
+
+    <h2>3. 危険物の規制</h2>
+    <p>
+        消防法では、火災の危険性が高い物質を「危険物」として指定し、その性質によって第1類から第6類に分類しています。
+    </p>
+
+    <h3>(1) 危険物の分類（第1類〜第6類）</h3>
+    <p>第4類消防設備士の試験でも、この分類表は頻出です。特に「第4類」が何であるかは必須知識です。</p>
+    <table class="compare-table">
+        <tr>
+            <th>類別</th>
+            <th>性質</th>
+            <th>主な品名</th>
+        </tr>
+        <tr>
+            <td>第1類</td>
+            <td>酸化性固体</td>
+            <td>塩素酸塩類など</td>
+        </tr>
+        <tr>
+            <td>第2類</td>
+            <td>可燃性固体</td>
+            <td>硫黄、鉄粉など</td>
+        </tr>
+        <tr>
+            <td>第3類</td>
+            <td>自然発火性物質<br>および禁水性物質</td>
+            <td>カリウム、ナトリウムなど</td>
+        </tr>
+        <tr>
+            <td><b>第4類</b></td>
+            <td><b>引火性液体</b></td>
+            <td><b>ガソリン、灯油、軽油、重油など</b></td>
+        </tr>
+        <tr>
+            <td>第5類</td>
+            <td>自己反応性物質</td>
+            <td>ニトロ化合物など</td>
+        </tr>
+        <tr>
+            <td>第6類</td>
+            <td>酸化性液体</td>
+            <td>過酸化水素など</td>
+        </tr>
+    </table>
+
+    <h3>(2) 危険物施設（製造所等）の種類</h3>
+    <p>
+        指定数量以上の危険物を扱う場所をまとめて<b>「製造所等」</b>といい、以下の3種・計12種類に分けられます。
+    </p>
+    <table class="compare-table">
+        <tr>
+            <th>区分</th>
+            <th>施設名</th>
+            <th>内容</th>
+        </tr>
+        <tr>
+            <td><b>製造所</b></td>
+            <td>製造所</td>
+            <td>危険物を製造する施設。</td>
+        </tr>
+        <tr>
+            <td rowspan="2"><b>貯蔵所</b><br><small>（貯める）</small></td>
+            <td>屋内・屋外貯蔵所</td>
+            <td>屋内や屋外の場所で貯蔵するもの。</td>
+        </tr>
+        <tr>
+            <td>タンク貯蔵所<br><small>（屋内・屋外・地下・簡易・移動）</small></td>
+            <td>タンクに入れて貯蔵するもの。<br>※タンクローリーは「移動タンク貯蔵所」という。</td>
+        </tr>
+        <tr>
+            <td rowspan="3"><b>取扱所</b><br><small>（使う・売る）</small></td>
+            <td>給油取扱所</td>
+            <td>ガソリンスタンド。</td>
+        </tr>
+        <tr>
+            <td>販売取扱所</td>
+            <td>店舗で危険物を販売する場所。</td>
+        </tr>
+        <tr>
+            <td>移送・一般取扱所</td>
+            <td>パイプライン（移送）や、ボイラー室など（一般）。</td>
+        </tr>
+    </table>
+
+    <h3>(3) 設置・変更の手続き（許可と届出）</h3>
+    <p>
+        製造所等を設置・変更する場合、誰の許可が必要でしょうか。<br>
+        <b>「消防本部があるかないか」</b>で申請先が変わる点に注意です。
+    </p>
+
+    <table class="compare-table">
+        <tr>
+            <th>区分</th>
+            <th>申請先（許可権者）</th>
+        </tr>
+        <tr>
+            <td>
+                <b>消防本部・消防署が<br>ある市町村</b>
+            </td>
+            <td>
+                <b>市町村長</b><br>
+                <span class="note">※消防長ではありません！</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>消防本部・消防署が<br><span class="red-text">ない</span>市町村</b>
+            </td>
+            <td>
+                <b>都道府県知事</b>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>移送取扱所</b><br>
+                （パイプライン）
+            </td>
+            <td>
+                ・2以上の市町村にまたがる：<b>都道府県知事</b><br>
+                ・2以上の都道府県にまたがる：<b>総務大臣</b>
+            </td>
+        </tr>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">許可と届出の違い</span>
+        <ul>
+            <li><b>許可</b>（事前）：製造所等の<b>設置</b>（新設）、位置・構造・設備の<b>変更</b>。</li>
+            <li><b>届出</b>（事後など）：品名・数量の変更（10日前まで）、廃止、譲渡、保安監督者の選任・解任。</li>
+        </ul>
+    </div>
+
+    <h3>(4) 危険物取扱者制度</h3>
+    <p>製造所等で危険物を扱うには、以下の資格が必要です。</p>
+    <ul>
+        <li><b>甲種</b>：すべての種類の危険物を扱える。立会いができる。</li>
+        <li><b>乙種</b>：免状で指定された類の危険物のみ扱える。立会いができる。</li>
+        <li><b>丙種</b>：第4類の一部（ガソリン、灯油、軽油等）のみ扱える。<span class="red-text">立会いはできない。</span></li>
+    </ul>
+
+    <div class="quiz-section">
+        <h3>【1-6】 理解度チェックテスト</h3>
+        <p>3つのテーマから複合的に出題します。知識を整理しましょう。</p>
+        <hr>
+
+        <p><b>問1</b>　危険物および防炎規制に関する記述として、誤っているものはどれか。</p>
+        <ol>
+            <li>ガソリンや灯油は、消防法別表第1の第4類（引火性液体）に分類される。</li>
+            <li>高さ31mを超える高層建築物のカーテンは、防炎物品でなければならない。</li>
+            <li>消防本部のある市に給油取扱所（ガソリンスタンド）を設置する場合、消防長の許可を受けなければならない。</li>
+            <li>タンクローリーのような車両に固定されたタンクで危険物を貯蔵・取り扱う施設を、移動タンク貯蔵所という。</li>
+        </ol>
+        
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：3</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>1, 2, 4は正しい記述です。</li>
+                    <li><b>3が誤りです。</b>消防本部がある市町村の場合、許可権者は<b>「市町村長」</b>です。「消防長」ではありません。</li>
+                </ul>
+            </div>
+        </details>
+
+        <hr style="border-top:1px dashed #ddd; margin: 20px 0;">
+
+        <p><b>問2</b>　消防設備士に関する記述として、正しいものはどれか。</p>
+        <ol>
+            <li>乙種消防設備士は、消防用設備等の工事および整備を行うことができる。</li>
+            <li>免状を亡失して再交付を受けた後、亡失した免状を発見した場合は、発見した日から10日以内に、居住地の都道府県知事に提出しなければならない。</li>
+            <li>消防設備士は、免状の交付を受けた日以後、最初の4月1日から2年以内に講習を受けなければならない。</li>
+            <li>免状の記載事項（本籍等）に変更が生じた場合は、総務大臣に書換えを申請しなければならない。</li>
+        </ol>
+
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：3</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>1は誤り。乙種は工事ができません（整備・点検のみ）。</li>
+                    <li>2は誤り。発見した免状は、居住地ではなく<b>「再交付を受けた知事」</b>へ提出します。</li>
+                    <li><b>3が正解です。</b>初回の講習は2年以内です。</li>
+                    <li>4は誤り。書換え申請先は「交付を受けた知事」または「居住地・勤務地の知事」です。総務大臣ではありません。</li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+</div>
+
+<script>
+(() => {
+  const send = () => {
+    const height = document.documentElement.scrollHeight;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "resize", id: "1-6", height }, "*");
+    }
+  };
+  window.addEventListener("load", () => {
+    send();
+    setTimeout(send, 200);
+    setTimeout(send, 600);
+  });
+  window.addEventListener("resize", send);
+})();
+</script>
+</body>
+</html>

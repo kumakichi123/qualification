@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4類消防設備士 教科書 | 1-7 設置基準と検定制度</title>
+<style>
+    /* --- 基本設定 --- */
+    :root {
+        --main-color: #2c3e50;
+        --accent-red: #e74c3c;
+        --accent-bg-red: #fadbd8; 
+        --accent-blue: #2980b9;
+        --accent-bg-blue: #d6eaf8;
+        --bg-color: #fdfbf7;
+        --panel-bg: #ffffff;
+        --border-color: #ddd;
+    }
+
+    body {
+        font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--main-color);
+        line-height: 1.8;
+        margin: 0;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: var(--panel-bg);
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+        background-color: var(--main-color);
+        color: #fff;
+        padding: 15px 20px;
+        border-radius: 4px;
+        font-size: 24px;
+        margin-bottom: 30px;
+        text-align: center;
+        letter-spacing: 0.05em;
+    }
+
+    h2 {
+        border-bottom: 3px solid var(--main-color);
+        padding-bottom: 5px;
+        margin-top: 50px;
+        font-size: 20px;
+    }
+
+    h3 {
+        border-left: 6px solid var(--accent-red);
+        padding-left: 10px;
+        margin-top: 40px;
+        font-size: 18px;
+        background: linear-gradient(to right, #fef9f9, #fff);
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+    
+    h4 {
+        margin-top: 25px;
+        font-size: 16px;
+        color: var(--main-color);
+        border-bottom: 1px dashed #ccc;
+        padding-bottom: 3px;
+        display: inline-block;
+        font-weight: bold;
+    }
+
+    p { margin-bottom: 1.5em; }
+    .red-text { color: var(--accent-red); font-weight: bold; }
+    b { color: #000; background: linear-gradient(transparent 70%, #ffeb3b 70%); }
+    .note { font-size: 0.9em; color: #666; margin-left: 1em; }
+
+    /* --- ボックス類 --- */
+    .intro-box {
+        background-color: #eaf2f8;
+        border: 2px solid #aed6f1;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+    .point-box {
+        background-color: #fef5e7;
+        border: 2px solid #f5b041;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .box-title {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+        color: #d35400;
+    }
+
+    /* --- テーブル --- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95rem;
+    }
+    th, td {
+        border: 1px solid var(--border-color);
+        padding: 12px 15px;
+        vertical-align: top;
+    }
+    .compare-table th {
+        background-color: #f2f2f2;
+        width: 30%;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    /* --- 問題・解説 --- */
+    .quiz-section {
+        margin-top: 50px;
+        padding: 20px;
+        background-color: #fff;
+        border: 2px dashed var(--main-color);
+        border-radius: 10px;
+    }
+    details {
+        margin-top: 15px;
+        background-color: #f8f9fa;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    details:hover { background-color: #e9ecef; }
+    summary { font-weight: bold; color: var(--main-color); outline: none; }
+    .answer-box {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ccc;
+        color: #333;
+    }
+
+    /* --- スマホ対応 --- */
+    @media (max-width: 600px) {
+        .container { padding: 15px; }
+        h1 { font-size: 20px; }
+        th, td { display: block; width: 100%; box-sizing: border-box; }
+        th { text-align: left; background-color: #f2f2f2; }
+    }
+</style>
+</head>
+<body>
+<div class="container">
+
+    <h1>1-7 設置基準と検定制度</h1>
+
+    <div class="intro-box">
+        <span class="box-title">第1章の総仕上げ</span>
+        <p>
+            第1章「消防関係法令」の最後となるこの単元では、設備の信頼性を担保する検定制度と、第4類消防設備士にとって最も重要な自動火災報知設備の設置基準について学びます。
+        </p>
+        <p>
+            特に自動火災報知設備は、建物の規模（延べ面積）で決まる場合と、特定の階や用途（部分）で決まる場合があり、試験の最頻出項目です。表を使って体系的に整理しましょう。
+        </p>
+    </div>
+
+    <h2>1. 検定制度と自主表示制度</h2>
+    <p>
+        消防用設備等の機器には、国が定める規格に適合していることを保証するため、「検定」または「自主表示」の義務があります。
+    </p>
+
+    <h3>(1) 検定対象機械器具等</h3>
+    <p>
+        特に重要な機器は、日本消防検定協会などによる検定に合格し、<strong>型式適合検定合格証</strong>の表示がなければ、販売・陳列・工事使用ができません。
+    </p>
+    <div class="point-box">
+        <ul>
+            <li><strong>検定の実施者</strong>：日本消防検定協会 または 登録検定機関</li>
+            <li><strong>型式承認の権限者</strong>：総務大臣</li>
+        </ul>
+    </div>
+    <table class="compare-table">
+        <tr>
+            <th>主な検定対象品目（12品目）</th>
+        </tr>
+        <tr>
+            <td>
+                <ul>
+                    <li><strong>感知器</strong>、発信機、受信機、中継器</li>
+                    <li><strong>消火器</strong>、消火薬剤（二酸化炭素を除く）</li>
+                    <li>閉鎖型スプリンクラーヘッド</li>
+                    <li>住宅用防災警報器</li>
+                    <li>避難はしご（金属製）、緩降機</li>
+                </ul>
+                <span class="note">※「消防用ホース」はここには含まれません。</span>
+            </td>
+        </tr>
+    </table>
+
+    <h3>(2) 自主表示対象機械器具等</h3>
+    <p>
+        メーカー自身が規格適合を確認し、その旨を表示する制度です。表示がないものは販売・陳列できません。
+    </p>
+    <table class="compare-table">
+        <tr>
+            <th>主な自主表示対象品目</th>
+        </tr>
+        <tr>
+            <td>
+                <ul>
+                    <li><strong>消防用ホース</strong></li>
+                    <li>動力消防ポンプ</li>
+                    <li>消防用吸管、結合金具</li>
+                    <li>漏電火災警報器</li>
+                    <li>エアゾール式簡易消火具</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+    <h2>2. 自動火災報知設備の設置基準</h2>
+    <p>
+        「どこに設置義務があるか」は、以下の3つの視点で判断します。
+    </p>
+    <ol>
+        <li><strong>用途と規模</strong>（延べ面積による基準）</li>
+        <li><strong>危険度</strong>（面積に関係なく設置する基準）</li>
+        <li><strong>構造と階</strong>（部分的に設置する基準）</li>
+    </ol>
+
+    <h3>(1) 延べ面積にかかわらず設置が必要な防火対象物</h3>
+    <p>以下の施設は、面積が小さくても建物全体に設置義務があります。</p>
+    <ul>
+        <li><strong>カラオケボックス</strong>、個室ビデオ店、ネットカフェ等</li>
+        <li><strong>旅館、ホテル</strong>、宿泊所</li>
+        <li><strong>病院、診療所</strong>（入院施設のあるもの）</li>
+        <li><strong>自力避難困難者入所施設</strong>（老人ホーム等）</li>
+        <li><strong>蒸気浴場、熱気浴場</strong>（サウナ等）※延べ面積200㎡以上の場合が多いが、実質ほぼ全対象</li>
+        <li><strong>重要文化財</strong></li>
+        <li><strong>地下街、準地下街</strong>（※延べ面積1000㎡未満でも原則必要）</li>
+        <li><strong>特定1階段等防火対象物</strong>（地下または3階以上に特定用途があり、屋内階段が1つのもの）</li>
+    </ul>
+
+    <h3>(2) 延べ面積に応じて設置が必要な防火対象物</h3>
+    <p>上記以外は、建物の危険度（特定・非特定）に応じて面積基準が決まっています。</p>
+    <table class="compare-table">
+        <tr>
+            <th>区分</th>
+            <th>基準面積（延べ面積）</th>
+            <th>対象例</th>
+        </tr>
+        <tr>
+            <td>
+                <strong>特定防火対象物</strong>
+            </td>
+            <td>
+                <span class="red-text">300㎡ 以上</span>
+            </td>
+            <td>
+                飲食店、物品販売店舗、病院（入院なし）、幼稚園など
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <strong>非特定防火対象物</strong><br>
+                （寝泊まりあり）
+            </td>
+            <td>
+                <span class="red-text">500㎡ 以上</span>
+            </td>
+            <td>
+                共同住宅、寄宿舎、工場、倉庫、駐車場など
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <strong>非特定防火対象物</strong><br>
+                （その他）
+            </td>
+            <td>
+                <span class="red-text">1,000㎡ 以上</span>
+            </td>
+            <td>
+                事務所、図書館、神社、学校（小中高）など
+            </td>
+        </tr>
+    </table>
+    <div class="point-box">
+        <span class="box-title">複合用途防火対象物の扱い</span>
+        <p>
+            飲食店や店舗などの「特定用途」を含む複合用途防火対象物は、建物全体を<strong>特定防火対象物</strong>とみなします。<br>
+            つまり、建物全体の延べ面積が <strong>300㎡以上</strong> であれば、原則として全館に設置義務が生じます。
+        </p>
+    </div>
+
+    <h3>(3) 建物の「部分」に設置が必要な基準</h3>
+    <p>
+        建物全体の基準（延べ面積）に達していなくても、以下の危険な「階」や「場所」には設置義務が生じます。
+    </p>
+
+    <h4>① 地階・無窓階・3階以上の階（重要）</h4>
+    <table class="compare-table">
+        <tr>
+            <th>階の用途</th>
+            <th>設置基準（床面積）</th>
+        </tr>
+        <tr>
+            <td>
+                <strong>特定用途</strong><br>
+                （飲食店、店舗、遊技場など）
+            </td>
+            <td>
+                床面積 <span class="red-text">100㎡ 以上</span><br>
+                （※地階・無窓階の場合）
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <strong>上記以外</strong><br>
+                （事務所、倉庫など）
+            </td>
+            <td>
+                床面積 <span class="red-text">300㎡ 以上</span>
+            </td>
+        </tr>
+    </table>
+
+    <h4>② その他の特定部分</h4>
+    <table class="compare-table">
+        <tr>
+            <th>場所</th>
+            <th>設置基準</th>
+        </tr>
+        <tr>
+            <td><strong>11階以上の階</strong></td>
+            <td>面積に関係なく<strong>すべて</strong></td>
+        </tr>
+        <tr>
+            <td><strong>通信機器室</strong></td>
+            <td>床面積 500㎡ 以上</td>
+        </tr>
+        <tr>
+            <td><strong>指定可燃物</strong></td>
+            <td>指定数量の500倍以上を貯蔵・取り扱うもの</td>
+        </tr>
+        <tr>
+            <td><strong>駐車場</strong></td>
+            <td>
+                地階または2階以上で、床面積 <strong>200㎡ 以上</strong><br>
+                （※1階の駐車場は対象外）
+            </td>
+        </tr>
+        <tr>
+            <td><strong>道路の用に供する部分</strong></td>
+            <td>
+                屋上：600㎡ 以上<br>
+                それ以外：400㎡ 以上
+            </td>
+        </tr>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">スプリンクラー設備による免除</span>
+        <p>
+            有効なスプリンクラー設備等が設置されている範囲は、自動火災報知設備の設置を省略できます。<br>
+            ただし、<strong>特定防火対象物、地下街、11階以上の階、無窓階</strong>などは免除されません（省略不可）。
+        </p>
+    </div>
+
+    <h2>3. その他の警報設備の設置基準</h2>
+
+    <h3>(1) ガス漏れ火災警報設備</h3>
+    <p>温泉施設や、地下の密閉空間などでガス漏れを検知する設備です。</p>
+    <ul>
+        <li><strong>地下街</strong>：延べ面積 1,000㎡ 以上</li>
+        <li><strong>準地下街</strong>：延べ面積 1,000㎡ 以上 かつ 特定用途 500㎡ 以上</li>
+        <li><strong>特定防火対象物の地階</strong>：床面積 1,000㎡ 以上</li>
+        <li><strong>温泉採取施設</strong>：すべて</li>
+    </ul>
+
+    <h3>(2) 消防機関へ通報する火災報知設備（火災通報装置）</h3>
+    <p>
+        ボタン一つ、または自動で119番通報する装置です。<br>
+        <strong>「常時通報可能な電話」があっても省略できない</strong>施設（寝たきりの人が多い施設など）を覚えましょう。
+    </p>
+    <table class="compare-table">
+        <tr>
+            <th>省略不可の施設</th>
+            <th>基準</th>
+        </tr>
+        <tr>
+            <td>
+                病院・診療所（入院あり）<br>
+                助産所（入院あり）
+            </td>
+            <td>すべて</td>
+        </tr>
+        <tr>
+            <td>
+                自力避難困難者入所施設<br>
+                （老人ホーム等）
+            </td>
+            <td>すべて</td>
+        </tr>
+        <tr>
+            <td>
+                旅館・ホテル・宿泊所
+            </td>
+            <td>延べ面積 500㎡ 以上</td>
+        </tr>
+    </table>
+
+    <div class="quiz-section">
+        <h3>【1-7】 理解度チェックテスト</h3>
+        <hr>
+
+        <p><strong>問1</strong>　消防法令上、延べ面積にかかわらず自動火災報知設備を設置しなければならない防火対象物はどれか。</p>
+        <ol>
+            <li>図書館</li>
+            <li>カラオケボックス</li>
+            <li>小学校</li>
+            <li>共同住宅</li>
+        </ol>
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：2</span></p>
+                <p><strong>解説：</strong></p>
+                <ul>
+                    <li>1（図書館）、3（小学校）、4（共同住宅）は、それぞれ1000㎡、500㎡、500㎡という面積基準があります。</li>
+                    <li><strong>2（カラオケボックス）</strong>は、個室があり避難が難しいため、面積に関係なく設置義務があります。</li>
+                </ul>
+            </div>
+        </details>
+
+        <hr style="border-top:1px dashed #ddd; margin: 20px 0;">
+
+        <p><strong>問2</strong>　自動火災報知設備の設置基準について、誤っているものはどれか。</p>
+        <ol>
+            <li>延べ面積300㎡の飲食店には、設置義務がある。</li>
+            <li>延べ面積300㎡の共同住宅には、設置義務がある。</li>
+            <li>飲食店の地階で、床面積が150㎡のものには、設置義務がある。</li>
+            <li>地階または2階以上にある駐車場で、床面積が200㎡以上のものには、設置義務がある。</li>
+        </ol>
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：2</span></p>
+                <p><strong>解説：</strong></p>
+                <ul>
+                    <li>1は正しい。飲食店（特定防火対象物）の基準は300㎡以上です。</li>
+                    <li><strong>2が誤り。</strong>共同住宅（非特定防火対象物）の基準は<strong>500㎡以上</strong>です。</li>
+                    <li>3は正しい。飲食店の地階は、床面積100㎡以上で設置義務が生じます。</li>
+                    <li>4は正しい。駐車場の基準は200㎡以上です。</li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+</div>
+<script>
+(() => {
+  const send = () => {
+    const height = document.documentElement.scrollHeight;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "resize", id: "1-7", height }, "*");
+    }
+  };
+  window.addEventListener("load", () => {
+    send();
+    setTimeout(send, 200);
+    setTimeout(send, 600);
+  });
+  window.addEventListener("resize", send);
+})();
+</script>
+</body>
+</html>
