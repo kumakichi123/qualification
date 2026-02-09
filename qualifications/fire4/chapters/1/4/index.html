@@ -1,0 +1,573 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第4類消防設備士 教科書 | 1-4 消防用設備等の種類と構造</title>
+<style>
+    /* --- 基本設定 --- */
+    :root {
+        --main-color: #2c3e50;    /* 濃い紺色 */
+        --accent-red: #e74c3c;    /* 重要・暗記用（赤） */
+        --accent-bg-red: #fadbd8; 
+        --accent-blue: #2980b9;   /* 解説用（青） */
+        --accent-bg-blue: #d6eaf8;
+        --bg-color: #fdfbf7;      /* 生成り色 */
+        --panel-bg: #ffffff;      
+        --border-color: #ddd;
+    }
+
+    body {
+        font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--main-color);
+        line-height: 1.8;
+        margin: 0;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: var(--panel-bg);
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+        background-color: var(--main-color);
+        color: #fff;
+        padding: 15px 20px;
+        border-radius: 4px;
+        font-size: 24px;
+        margin-bottom: 30px;
+        text-align: center;
+        letter-spacing: 0.05em;
+    }
+
+    h2 {
+        border-bottom: 3px solid var(--main-color);
+        padding-bottom: 5px;
+        margin-top: 50px;
+        font-size: 20px;
+    }
+
+    h3 {
+        border-left: 6px solid var(--accent-red);
+        padding-left: 10px;
+        margin-top: 40px;
+        font-size: 18px;
+        background: linear-gradient(to right, #fef9f9, #fff);
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+    
+    h4 {
+        margin-top: 25px;
+        font-size: 16px;
+        color: var(--main-color);
+        border-bottom: 1px dashed #ccc;
+        padding-bottom: 3px;
+        display: inline-block;
+        font-weight: bold;
+    }
+
+    p { margin-bottom: 1.5em; }
+    .red-text { color: var(--accent-red); font-weight: bold; }
+    b { color: #000; background: linear-gradient(transparent 70%, #ffeb3b 70%); }
+    .note { font-size: 0.9em; color: #666; margin-left: 1em; }
+
+    /* --- ボックス類 --- */
+    .intro-box {
+        background-color: #eaf2f8;
+        border: 2px solid #aed6f1;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+    .point-box {
+        background-color: #fef5e7;
+        border: 2px solid #f5b041;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .danger-box {
+        background-color: #fff5f5;
+        border: 2px solid #ffcccc;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+    }
+    .box-title {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+        color: #d35400;
+    }
+
+    /* --- テーブル --- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95rem;
+    }
+    th, td {
+        border: 1px solid var(--border-color);
+        padding: 12px 15px;
+        vertical-align: top;
+    }
+    .compare-table th {
+        background-color: #f2f2f2;
+        width: 25%;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    /* --- 図解用CSS --- */
+    .diagram-container.compare {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 30px 0;
+        padding: 20px;
+        background-color: #fff;
+        border: 1px dashed #ccc;
+        border-radius: 8px;
+        overflow-x: auto; /* スマホではみ出さないように */
+    }
+    .building {
+        width: var(--b-w, 120px);
+        height: var(--b-h, 100px);
+        background-color: #ecf0f1;
+        border: 2px solid #34495e;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        color: #2c3e50;
+        text-align: center;
+        position: relative;
+        font-size: 0.9em;
+    }
+    .rei8-wall {
+        width: 10px;
+        height: var(--wall-h, 110px);
+        background-color: #e74c3c;
+        margin: 0 5px;
+        position: relative;
+    }
+    .rei8-wall::after {
+        content: "完全区画";
+        position: absolute;
+        top: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 10px;
+        color: #e74c3c;
+        white-space: nowrap;
+        font-weight: bold;
+    }
+    .walkway {
+        width: 60px;
+        height: 40px;
+        border-top: 2px solid #34495e;
+        border-bottom: 2px solid #34495e;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 10px;
+        color: #555;
+        background-color: #fff;
+        z-index: 1; /* 建物より前に出すか後ろかはお好みで */
+    }
+    .caption {
+        text-align: center;
+        font-size: 0.9em;
+        margin-top: -10px;
+        margin-bottom: 20px;
+        font-weight: bold;
+        color: #555;
+    }
+    
+    /* --- 問題・解説 --- */
+    .quiz-section {
+        margin-top: 50px;
+        padding: 20px;
+        background-color: #fff;
+        border: 2px dashed var(--main-color);
+        border-radius: 10px;
+    }
+    details {
+        margin-top: 15px;
+        background-color: #f8f9fa;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    details:hover { background-color: #e9ecef; }
+    summary { font-weight: bold; color: var(--main-color); outline: none; }
+    .answer-box {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ccc;
+        color: #333;
+    }
+
+    /* --- スマホ対応 --- */
+    @media (max-width: 600px) {
+        .container { padding: 15px; }
+        h1 { font-size: 20px; }
+        th, td { display: block; width: 100%; box-sizing: border-box; }
+        th { text-align: left; background-color: #f2f2f2; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>1-4 消防用設備等の種類と構造</h1>
+
+    <div class="intro-box">
+        <span class="box-title">💡 設備は「セット」で考える</span>
+        <p>
+            1-3までで「建物」と「人」が決まりました。次はいよいよ、<b>「実際にどんな機械（設備）を置くのか？」</b>という話に入ります。
+        </p>
+        <p>
+            この単元では、設備の分類、試験で頻出の<b>「建物の数え方（どこまでを1つの建物と見るか）」</b>、そして法改正や用途変更があった場合の<b>「新しい基準への適合（遡及）」</b>という5つのルールを学びます。
+        </p>
+    </div>
+
+    <h3>1. 消防用設備等の分類（3種＋2種）</h3>
+    <p>
+        消防法では、設備を大きく以下の「3つの設備」と「2つの追加施設」に分類しています。<br>
+        試験では<b>「どの設備がどのグループか？」</b>が問われます。
+    </p>
+
+    <h4>(1) 消防の用に供する設備（メインの3分類）</h4>
+    <table class="compare-table">
+        <tr>
+            <th>分類</th>
+            <th>目的</th>
+            <th>具体例（第4類に関連するものなど）</th>
+        </tr>
+        <tr>
+            <td>
+                <b>消火設備</b>
+            </td>
+            <td>
+                火を消す
+            </td>
+            <td>
+                ・消火器、簡易消火用具<br>
+                ・屋内（屋外）消火栓設備<br>
+                ・スプリンクラー設備
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>警報設備</b>
+            </td>
+            <td>
+                火事を知らせる
+            </td>
+            <td>
+                ・<span class="red-text">自動火災報知設備</span>（第4類の主役）<br>
+                ・ガス漏れ火災警報設備<br>
+                ・漏電火災警報器<br>
+                ・非常警報設備（ベル、放送）<br>
+                ・消防機関へ通報する火災報知設備
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>避難設備</b>
+            </td>
+            <td>
+                逃げるのを助ける
+            </td>
+            <td>
+                ・避難器具（はしご、救助袋、緩降機）<br>
+                ・誘導灯、誘導標識
+            </td>
+        </tr>
+    </table>
+
+    <h4>(2) その他の2分類（消防隊などが使うもの）</h4>
+    <table class="compare-table">
+        <tr>
+            <th>分類</th>
+            <th>内容</th>
+        </tr>
+        <tr>
+            <td>
+                <b>消防用水</b>
+            </td>
+            <td>
+                ・防火水槽<br>
+                ・指定数量の水を供給する施設
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>消火活動上<br>必要な施設</b>
+            </td>
+            <td>
+                <b>【消防隊が活動に使う設備】</b><br>
+                ・排煙設備（煙を出す）<br>
+                ・<span class="red-text">連結送水管</span>（消防車から水を送る）<br>
+                ・連結散水設備<br>
+                ・非常コンセント設備<br>
+                ・無線通信補助設備
+            </td>
+        </tr>
+    </table>
+
+    <div class="point-box">
+        <span class="box-title">覚え方のコツ</span>
+        <p>「スプリンクラー」は自動で消火する<b>消火設備</b>ですが、「連結散水設備」は消防隊が水を送らないと出ないので<b>消火活動上必要な施設</b>です。</p>
+    </div>
+
+    <h3>2. 設置単位（1棟か？ 別棟か？）</h3>
+    <p>
+        消防設備は、原則として<b>「建物1棟」を単位</b>として設置します。<br>
+        しかし、構造によっては扱いが変わります。ここを図解で理解しましょう。
+    </p>
+
+    <h4>(1) 別棟とみなすケース（令8区画）</h4>
+    <p>
+        1つの建物に見えても、<b>「開口部のない耐火構造の床または壁」</b>で完全に区切られている場合は、それぞれを<b>「別の建物」</b>として扱います。
+    </p>
+
+    <div class="diagram-container compare">
+        <div class="building" style="background-color:#dff9fb; --b-w: 170px; --b-h: 120px;">
+            店舗<br>(250㎡)
+        </div>
+        <div class="rei8-wall" style="--wall-h: 130px;"></div>
+        <div class="building" style="background-color:#fef9e7; --b-w: 95px; --b-h: 80px;">
+            事務所<br>(50㎡)
+        </div>
+    </div>
+    <p class="caption">▲ 図：令8区画（完全に遮断されている＝別々の建物とみなす）</p>
+
+    <h4>(2) 1つの建物とみなすケース（渡り廊下）</h4>
+    <p>
+        逆に、別々の建物であっても<b>「渡り廊下」</b>などで接続されている場合は、原則として<b>「2つ合わせて1つの大きな建物」</b>とみなされます。
+    </p>
+
+    <div class="diagram-container compare">
+        <div class="building" style="--b-w: 200px; --b-h: 140px;">
+            本館<br>(1000㎡)
+        </div>
+        <div class="walkway">
+            渡り廊下
+        </div>
+        <div class="building" style="--b-w: 150px; --b-h: 110px;">
+            別館<br>(500㎡)
+        </div>
+    </div>
+    <p class="caption">▲ 図：渡り廊下接続（合算して1,500㎡の1棟とみなす）</p>
+
+    <h3>3. 複合用途防火対象物と地下街の特例</h3>
+    <table class="compare-table">
+        <tr>
+            <th>区分</th>
+            <th>原則の扱い</th>
+            <th>自動火災報知設備の特例</th>
+        </tr>
+        <tr>
+            <td>
+                <b>複合用途<br>防火対象物</b>
+            </td>
+            <td>
+                原則として、用途ごとの部分をそれぞれ<b>「別の防火対象物」</b>とみなして設備を設置します。<br>
+                （例：1F店舗には消火器が必要でも、2F住居には不要など）
+            </td>
+            <td>
+                ただし、<b>自動火災報知設備、スプリンクラー、屋内消火栓</b>などは、<b>「建物全体で1つ」</b>とみなして判断します。<br>
+                <span class="red-text">※特定用途が含まれる場合は、建物全体が厳しく規制されます。</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <b>地下街<br>（接続部）</b>
+            </td>
+            <td>
+                特定防火対象物の地階が、地下街と一体になっている場合、その地階部分は<b>「地下街の一部」</b>とみなされます。
+            </td>
+            <td>
+                地下街扱いになると、自火報やガス漏れ警報などの設置義務が生じます。
+            </td>
+        </tr>
+    </table>
+
+    <h3>4. 無窓階（むそうかい）</h3>
+    <p>
+        <b>定義</b>：避難上または消火活動上有効な開口部（窓など）の面積が、その階の<span class="red-text">床面積の 30分の1 未満</span>の階。<br>
+        <b>影響</b>：窓がないと煙がこもりやすく消防隊も進入できないため、スプリンクラー等の設置基準が非常に厳しくなります。
+    </p>
+
+    <h3>5. 新基準の適用（遡及適用）と用途変更</h3>
+    <p>
+        法改正で基準が厳しくなった場合や、建物の用途を変えた場合、原則は「現状のままでよい」ですが、以下の<b>5つのパターン</b>では<b>「新しい基準に合わせる（遡及）」</b>義務が発生します。
+    </p>
+
+    <div class="danger-box">
+        <span class="box-title">復習：特定防火対象物とは？</span>
+        <p>
+            不特定多数の人が出入りする、または避難困難者が利用する建物。(1節参照)<br>
+            例：<b>百貨店、ホテル、病院、地下街、飲食店</b>など。<br>
+            ※共同住宅、学校、工場、事務所などは「非特定」です。
+        </p>
+    </div>
+
+    <h4>【重要】新基準への適合が必要な5パターン</h4>
+    <table class="compare-table">
+        <tr>
+            <th style="width:5%;">No</th>
+            <th>パターン</th>
+            <th>詳細・ポイント</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>
+                <b>重要設備</b><br>
+                （常に遡及）
+            </td>
+            <td>
+                以下の設備は、人命に直結するため、どんな建物でも<b>常に最新基準</b>に合わせる必要があります。<br>
+                <ul>
+                    <li><span class="red-text">消火器</span>、簡易消火用具</li>
+                    <li><span class="red-text">自動火災報知設備</span>（特定防火対象物等のみ）</li>
+                    <li><span class="red-text">ガス漏れ火災警報設備</span>（特定防火対象物等のみ）</li>
+                    <li>避難器具</li>
+                    <li>誘導灯、誘導標識</li>
+                    <li>漏電火災警報器</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>
+                <b>既存不適格</b><br>
+                （違反していた）
+            </td>
+            <td>
+                改正前（または用途変更前）の時点ですでに<b>当時の基準に違反していた</b>場合は、当然ながら新しい基準に合わせて是正しなければなりません。
+            </td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>
+                <b>自主設置</b><br>
+                （新基準に適合）
+            </td>
+            <td>
+                既存の建物であっても、<b>自発的に新しい基準に適合するように設置</b>した場合は、その後はその基準に従うことになります。
+            </td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>
+                <b>増築・改築</b><br>
+                （大規模な工事）
+            </td>
+            <td>
+                既存の建物でも、以下の工事を行った場合は、建物全体の設備を<b>現在の（新しい）基準</b>に適合させなければなりません。<br>
+                <ul>
+                    <li>床面積 <b>1,000㎡以上</b> の増築・改築</li>
+                    <li>延べ面積の <b>1/2以上</b> の増築・改築</li>
+                    <li>主要構造部の壁の過半の修繕・模様替え</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>
+                <b>特定用途</b><br>
+                （危険な用途）
+            </td>
+            <td>
+                <b>【法改正の場合】</b><br>
+                特定防火対象物は、より厳しい防火管理が求められるため、改正時には新基準への適合が求められます。<br>
+                <b>【用途変更の場合】</b><br>
+                事務所（非特定）から飲食店（特定）にするなど、<b>特定防火対象物への用途変更</b>を行った場合は、新しい用途の基準に適合させなければなりません。
+            </td>
+        </tr>
+    </table>
+
+    <div class="quiz-section">
+        <h3>【1-4】 理解度チェックテスト</h3>
+        <p>ここまでの内容が定着しているか、実際の問題形式で確認しましょう。</p>
+        <hr>
+
+        <p><b>問1</b>　消防用設備等の分類について、誤っているものはどれか。</p>
+        <ol>
+            <li>スプリンクラー設備は、消火設備である。</li>
+            <li>連結散水設備は、消火設備である。</li>
+            <li>自動火災報知設備は、警報設備である。</li>
+            <li>防火水槽は、消防用水である。</li>
+        </ol>
+        
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：2</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li><b>2が誤りです。</b>連結散水設備は、消防隊が使用する<b>「消火活動上必要な施設」</b>に分類されます。</li>
+                    <li>その他は正しい分類です。</li>
+                </ul>
+            </div>
+        </details>
+
+        <hr style="border-top:1px dashed #ddd; margin: 20px 0;">
+
+        <p><b>問2</b>　消防用設備等の技術上の基準が改正された場合、既存の防火対象物であっても常に改正後の基準（新しい基準）に適合させなければならない設備はどれか。</p>
+        <ol>
+            <li>屋内消火栓設備</li>
+            <li>スプリンクラー設備</li>
+            <li>自動火災報知設備（図書館に設置されているもの）</li>
+            <li>自動火災報知設備（病院に設置されているもの）</li>
+        </ol>
+
+        <details>
+            <summary>クリックして正解と解説を表示</summary>
+            <div class="answer-box">
+                <p><span class="red-text">正解：4</span></p>
+                <p><b>解説：</b></p>
+                <ul>
+                    <li>1, 2は原則として改正前の基準でよい設備です。</li>
+                    <li>自動火災報知設備の遡及適用（新基準への適合）は、<b>特定防火対象物</b>等に限られます。</li>
+                    <li>3の図書館は「非特定」なので対象外です。</li>
+                    <li><b>4の病院は「特定防火対象物」</b>なので、法改正があった場合は新基準に合わせる義務があります。</li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+</div>
+
+<script>
+(() => {
+  const send = () => {
+    const height = document.documentElement.scrollHeight;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "resize", id: "1-4", height }, "*");
+    }
+  };
+  window.addEventListener("load", () => {
+    send();
+    setTimeout(send, 200);
+    setTimeout(send, 600);
+  });
+  window.addEventListener("resize", send);
+})();
+</script>
+</body>
+</html>
